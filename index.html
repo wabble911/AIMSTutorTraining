@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISO 42001 培訓講師手冊</title>
+<style>
+  :root{--navy:#0b2a4a;--orange:#ff6a13;--teal:#2f6f8f;--ink:#26323b;--mute:#65737e;--line:#dbe3ea;--bg:#f4f7fa;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px}
+  header{background:var(--navy);color:#fff;padding:40px 24px 32px}
+  header .wrap{max-width:960px;margin:auto}
+  header h1{margin:0 0 8px;font-size:30px}
+  header p{margin:0;opacity:.9}
+  .tag{display:inline-block;background:var(--orange);color:#fff;border-radius:4px;padding:2px 10px;font-size:13px;margin-bottom:12px}
+  nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+  nav .wrap{max-width:960px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:0 16px}
+  nav a{padding:12px 12px;color:var(--navy);text-decoration:none;font-size:14px;white-space:nowrap;border-bottom:3px solid transparent}
+  nav a:hover{border-bottom-color:var(--orange)}
+  main{max-width:960px;margin:auto;padding:24px 16px 64px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin:20px 0}
+  h2{margin:0 0 12px;font-size:22px;color:var(--navy)}
+  h2 .n{display:inline-block;background:var(--orange);color:#fff;border-radius:50%;width:28px;height:28px;line-height:28px;text-align:center;font-size:15px;margin-right:8px}
+  h3{margin:20px 0 6px;font-size:17px;color:var(--teal)}
+  .lead{font-size:18px;background:#fff6ef;border-left:5px solid var(--orange);padding:14px 18px;border-radius:6px;margin:0}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+  th{background:var(--navy);color:#fff;font-weight:600}
+  tr:nth-child(even) td{background:#f7f9fb}
+  .note{color:var(--mute);font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:12px 0}
+  .card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fbfcfd}
+  .card b{display:block;color:var(--navy);margin-bottom:4px}
+  .btn{display:inline-block;margin-top:8px;background:var(--orange);color:#fff;border:0;border-radius:6px;padding:7px 14px;font-size:14px;cursor:pointer;font-family:inherit}
+  .btn:hover{background:#e55a08}
+  .rule{border-radius:10px;padding:12px 16px;margin:10px 0;border:1px solid var(--line)}
+  .rule.ok{background:#eef8f3;border-color:#bfe3d0}
+  .rule.warn{background:#fff6e8;border-color:#f0d3a6}
+  .rule b{margin-right:6px}
+  .flow{margin:16px 0;overflow-x:auto}
+  .flow svg{min-width:760px;width:100%;height:auto}
+  details{border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin:8px 0;background:#fbfcfd}
+  summary{cursor:pointer;font-weight:600;color:var(--navy)}
+  ol,ul{padding-left:22px;margin:8px 0}
+  footer{text-align:center;color:var(--mute);font-size:13px;padding:16px}
+  @media print{nav{display:none}body{background:#fff}section{break-inside:avoid;border-color:#ccc}.btn{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="tag">培訓講師專用</span>
+  <h1>ISO 42001 培訓講師手冊</h1>
+  <p>培訓流程、時間配置與考核重點</p>
+</div></header>
+<nav><div class="wrap">
+  <a href="#overview">總覽</a><a href="#flow">流程圖</a><a href="#time">時間配置</a><a href="#prep">自習包與題庫</a>
+  <a href="#workshop">工作坊</a><a href="#assess">考核與規則</a><a href="#faq">常見問題</a>
+</div></nav>
+<main>
+
+<section id="overview">
+  <h2><span class="n">1</span>培訓總覽</h2>
+  <p class="lead">每一位站上講台的講師，都是在把艱深的標準，翻譯成學員能真正用得上的力量。這段培訓不是一道關卡，而是陪您把專業一步步打磨到位；準備得越紮實，站上台的那一刻就越從容。期待您成為學員信任的 42001 講師。</p>
+  <h3>您將練成的能力</h3>
+  <div class="grid">
+    <div class="card"><b>主條文差異</b>熟悉 42001 與 27001 主條文的 10 大重點差異。</div>
+    <div class="card"><b>附錄 B</b>熟讀附錄 B，能依指引解釋控制措施的重點。</div>
+    <div class="card"><b>實務證據</b>知道什麼樣的證據對應哪個條文，以及稽核會怎麼看。</div>
+    <div class="card"><b>上台試講</b>在工作坊上台試講，並通過 PM 的考核。</div>
+  </div>
+  <h3>加分條件（不是門檻）</h3>
+  <p>稽核員資格、其他標準的講師資格、AI 實務或顧問經驗、iPAS 等 AI 相關證照，會在評分時列為加分參考，但不能取代上列能力要求。</p>
+</section>
+
+<section id="flow">
+  <h2><span class="n">2</span>流程一圖看懂</h2>
+  <div class="flow">
+  <svg viewBox="0 0 1000 510" role="img" aria-label="培訓流程圖：申請、條文自習、四組讀書日與工作坊，以及 OB1 至 OB3 與上線授課" font-size="13" font-family="inherit">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7b8a96"/></marker></defs>
+
+    <text x="25" y="68" font-size="14" font-weight="600" fill="#2f6f8f">培訓流程</text>
+    <rect x="329" y="38" width="626" height="44" rx="8" fill="#fffaf5" stroke="#e0b48a" stroke-dasharray="5 4"/>
+    <g text-anchor="middle" fill="#26323b" font-size="12">
+      <text x="642" y="57">42001 PM 或 Training PM 任一位評為不及格 → 補強工作坊（上限 2 次）</text>
+      <text x="642" y="74" fill="#65737e">連續兩次補強仍未通過 → 暫停培訓</text>
+    </g>
+    <g fill="none" stroke="#c9a47c" stroke-width="1.25" stroke-dasharray="4 3">
+      <path d="M399 82V110"/><path d="M561 82V110"/><path d="M723 82V110"/><path d="M885 82V110"/>
+    </g>
+
+    <g fill="#fff" stroke="#7b8a96" stroke-width="1.25">
+      <rect x="25" y="110" width="130" height="120" rx="8"/><rect x="177" y="110" width="130" height="120" rx="8"/>
+      <rect x="329" y="110" width="140" height="120" rx="8"/><rect x="491" y="110" width="140" height="120" rx="8"/>
+      <rect x="653" y="110" width="140" height="120" rx="8"/><rect x="815" y="110" width="140" height="120" rx="8"/>
+    </g>
+    <g fill="#e8f1f6" class="simlink" onclick="openSim()" style="cursor:pointer"><title>點擊開啟學員模擬教室</title>
+      <rect x="337" y="142" width="124" height="38" rx="6"/><rect x="499" y="142" width="124" height="38" rx="6"/>
+      <rect x="661" y="142" width="124" height="38" rx="6"/><rect x="823" y="142" width="124" height="38" rx="6"/>
+    </g>
+    <g fill="#fff2e8">
+      <rect x="337" y="186" width="124" height="38" rx="6"/><rect x="499" y="186" width="124" height="38" rx="6"/>
+      <rect x="661" y="186" width="124" height="38" rx="6"/><rect x="823" y="186" width="124" height="38" rx="6"/>
+    </g>
+    <g fill="none" stroke="#7b8a96" stroke-width="1.25">
+      <path d="M155 170H177" marker-end="url(#ar)"/><path d="M307 170H329" marker-end="url(#ar)"/>
+      <path d="M469 170H491" marker-end="url(#ar)"/><path d="M631 170H653" marker-end="url(#ar)"/><path d="M793 170H815" marker-end="url(#ar)"/>
+    </g>
+    <g text-anchor="middle" fill="#26323b">
+      <text x="90" y="163" font-weight="600">① 填寫申請表</text><text x="90" y="182" font-size="11.5" fill="#65737e">Training PM 核准</text>
+      <text x="242" y="163" font-weight="600">② 條文自習</text><text x="242" y="182" font-size="11.5" fill="#65737e">2 天，先給題庫</text>
+
+      <text x="399" y="132" font-weight="600">場次 1</text>
+      <text pointer-events="none" x="399" y="157" font-size="11" fill="#65737e">讀書日</text><text pointer-events="none" x="399" y="172" font-size="11.5" fill="#2f6f8f" text-decoration="underline">模擬教室問答練習</text>
+      <text x="399" y="201" font-size="11" fill="#65737e">工作坊</text><text x="399" y="216" font-size="11.5">條文試講＋差異考核</text>
+
+      <text x="561" y="132" font-weight="600">場次 2</text>
+      <text pointer-events="none" x="561" y="157" font-size="11" fill="#65737e">讀書日</text><text pointer-events="none" x="561" y="172" font-size="11.5" fill="#2f6f8f" text-decoration="underline">模擬教室問答練習</text>
+      <text x="561" y="201" font-size="11" fill="#65737e">工作坊</text><text x="561" y="216" font-size="11.5">條文試講＋差異考核</text>
+
+      <text x="723" y="132" font-weight="600">場次 3</text>
+      <text pointer-events="none" x="723" y="157" font-size="11" fill="#65737e">讀書日</text><text pointer-events="none" x="723" y="172" font-size="11.5" fill="#2f6f8f" text-decoration="underline">模擬教室問答練習</text>
+      <text x="723" y="201" font-size="11" fill="#65737e">工作坊</text><text x="723" y="216" font-size="11.5">附錄 B 解釋＋考核</text>
+
+      <text x="885" y="132" font-weight="600">場次 4</text>
+      <text pointer-events="none" x="885" y="157" font-size="11" fill="#65737e">讀書日</text><text pointer-events="none" x="885" y="172" font-size="11.5" fill="#2f6f8f" text-decoration="underline">模擬教室問答練習</text>
+      <text x="885" y="201" font-size="11" fill="#65737e">工作坊</text><text x="885" y="216" font-size="11.5">附錄 B 解釋＋考核</text>
+    </g>
+
+    <text x="25" y="326" font-size="14" font-weight="600" fill="#2f6f8f">OB1–OB3</text>
+    <g fill="none" stroke="#7b8a96" stroke-width="1.25">
+      <path d="M561 230V340" marker-end="url(#ar)"/>
+      <path d="M885 230V300H723V340" marker-end="url(#ar)"/>
+      <path d="M469 380H491" marker-end="url(#ar)"/><path d="M631 380H653" marker-end="url(#ar)"/><path d="M793 380H815" marker-end="url(#ar)"/>
+    </g>
+    <text x="571" y="290" font-size="11.5" fill="#65737e">通過場次 2 後</text>
+    <text x="893" y="268" font-size="11.5" fill="#65737e">通過場次 4 後</text>
+    <g fill="#fff" stroke="#7b8a96" stroke-width="1.25">
+      <rect x="329" y="340" width="140" height="80" rx="8"/><rect x="491" y="340" width="140" height="80" rx="8"/><rect x="653" y="340" width="140" height="80" rx="8"/>
+    </g>
+    <rect x="815" y="340" width="140" height="80" rx="8" fill="#fff2e8" stroke="#ff6a13" stroke-width="2"/>
+    <g text-anchor="middle" fill="#26323b">
+      <text x="399" y="366" font-weight="600">OB1</text><text x="399" y="384" font-size="11.5">旁聽</text><text x="399" y="402" font-size="11.5" fill="#65737e">可在工作坊前進行</text>
+      <text x="561" y="366" font-weight="600">OB2</text><text x="561" y="384" font-size="11.5">試教主條文</text><text x="561" y="402" font-size="11.5" fill="#65737e">需通過差異考核</text>
+      <text x="723" y="366" font-weight="600">OB3</text><text x="723" y="384" font-size="11.5">完整試教</text><text x="723" y="402" font-size="11.5" fill="#65737e">需通過附錄 B 考核</text>
+      <text x="885" y="385" font-weight="600">上線授課</text>
+    </g>
+    <text x="25" y="458" fill="#26323b">特採：試講非常良好且兩位 PM 核准，可不用走完四場</text>
+    <text x="25" y="482" fill="#26323b">每場 OB 都填 delivery form：主講師核准 → Training PM 核准</text>
+  </svg>
+  <p style="margin:10px 0 0;font-size:14px;color:#65737e">流程圖中的藍色「讀書日／模擬教室問答練習」方塊可直接點擊，另開分頁進入學員模擬教室。</p>
+  <button class="btn" onclick="openSim()">開啟學員模擬教室</button>
+  </div>
+</section>
+
+<section id="time">
+  <h2><span class="n">3</span>時間配置</h2>
+  <table>
+    <tr><th>階段</th><th>天數</th><th>說明</th></tr>
+    <tr><td>申請</td><td>—</td><td>填寫 application form，經 Training PM 核准後才能參加</td></tr>
+    <tr><td>條文自習</td><td>2 天</td><td>先發放題庫，核准後預先預約；可分散在不同日子</td></tr>
+    <tr><td>讀書日</td><td>每場工作坊前 1 天，共 4 天</td><td>複習錯題與弱項，並使用模擬教室做問答練習</td></tr>
+    <tr><td>實戰工作坊</td><td>4 場，每場 1 天</td><td>條文試講、附錄 B 解釋與考核</td></tr>
+    <tr><td>補強工作坊</td><td>視情況，上限 2 次</td><td>未通過時才安排</td></tr>
+    <tr><td>OB1、OB2、OB3</td><td>依實際開班日</td><td>由排程人員協助依開班表挑班</td></tr>
+  </table>
+  <p class="note">確切日期由排程人員另行公告，預計在 2027 年第一季完成自習、工作坊與試講。</p>
+</section>
+
+<section id="prep">
+  <h2><span class="n">4</span>自習包與題庫</h2>
+  <p>自習包有兩份題庫，題庫內每一題都附「看答案」按鈕，方便您先自己作答，再對答案。點擊下方按鈕會另開分頁。</p>
+  <div class="grid">
+    <div class="card"><b>① 附錄 B 題庫</b>42001 附錄 A 的每個控制措施，共 38 項控制措施，每項 6 題（高、中、低難度各 2 題），解答附實務證據對應。
+      <br><button class="btn" onclick="openBank('appb')">開啟附錄 B 題庫</button></div>
+    <div class="card"><b>② 重點差異題庫</b>27001 與 42001 主條文的 10 大重點差異，每個差異 10 題（低 4、中 3、高 3 題），解答附實務證據對應。
+      <br><button class="btn" onclick="openBank('diff')">開啟重點差異題庫</button></div>
+  </div>
+  <h3>建議的使用順序</h3>
+  <ol>
+    <li>研讀 42001 條文與附錄 B，並透過兩份題庫進行重點練習。</li>
+    <li>先不看答案，自己作答，並寫下可能的實務證據。</li>
+    <li>作答後按「看答案」對照，標記錯題與想不清楚的地方。</li>
+    <li>在讀書日針對錯題與弱項複習，並使用模擬教室做問答練習。</li>
+  </ol>
+  <p class="note">工作坊現場會從題庫抽題並依您的回答追問，只背答案無法通過。</p>
+  <h3>10 大重點差異</h3>
+  <table>
+    <tr><th>#</th><th>主題</th><th>對應條文</th></tr>
+    <tr><td>1</td><td>適用範圍、術語與組織角色</td><td>第 1、3 章；4.1</td></tr>
+    <tr><td>2</td><td>利害關係人與要求</td><td>4.2</td></tr>
+    <tr><td>3</td><td>AI 政策</td><td>5.2</td></tr>
+    <tr><td>4</td><td>AI 目標與附錄 C</td><td>6.2</td></tr>
+    <tr><td>5</td><td>AI 風險評鑑</td><td>6.1.2；8.2</td></tr>
+    <tr><td>6</td><td>風險處理、適用性聲明與控制措施來源</td><td>6.1.3；8.3</td></tr>
+    <tr><td>7</td><td>AI 系統衝擊評鑑</td><td>6.1.4；8.4</td></tr>
+    <tr><td>8</td><td>營運規劃與管控、AI 系統生命週期</td><td>8.1–8.4；附錄 A.6</td></tr>
+    <tr><td>9</td><td>資源、能力與認知</td><td>7.1–7.3</td></tr>
+    <tr><td>10</td><td>紀錄與文件化資訊</td><td>7.5；8.2–8.4 的紀錄</td></tr>
+  </table>
+  <p class="note">題目與答案為草案，正式使用前將由資深稽核員對照正式版審閱，請以標準原文為準。</p>
+</section>
+
+<section id="workshop">
+  <h2><span class="n">5</span>實戰工作坊進行方式</h2>
+  <p>共 4 場，每場 1 天，每場前另外安排一天為讀書日。每位講師都要上台試講指定主題，並進行指定的附錄 B 考核。42001 PM 與 Training PM 全程參與評審。</p>
+  <table>
+    <tr><th>場次</th><th>內容</th><th>建議時間（每人）</th><th>通過後</th></tr>
+    <tr><td>第 1–2 場</td><td>條文試講；27001 與 42001 重點差異考核（現場抽題口試）</td><td>試講約 60 分鐘；差異口試約 30 分鐘</td><td>可進 OB2</td></tr>
+    <tr><td>第 3–4 場</td><td>附錄 B 解釋與考核：解釋指定的控制措施與指引，說明對應的實務證據，並抽題口試</td><td>約 50 分鐘</td><td>可進 OB3</td></tr>
+  </table>
+  <p class="note">場次內容與時間為建議分配，會依實際人數調整。</p>
+  <ul>
+    <li>條文主題與附錄 B 的負責範圍，會在公告時事先指定，讓您有時間準備。</li>
+    <li>題目在現場抽籤決定。</li>
+    <li>每場結束後，兩位 PM 當場給出通過或不通過，並寫下理由。</li>
+  </ul>
+</section>
+
+<section id="assess">
+  <h2><span class="n">6</span>考核重點與通過條件</h2>
+  <h3>評分面向（草案）</h3>
+  <table>
+    <tr><th>面向</th><th>評審看什麼</th></tr>
+    <tr><td>條文正確性</td><td>條文要求是否說得準確，能否明確解釋 27001 與 42001 的差異</td></tr>
+    <tr><td>附錄 B 解釋</td><td>能否依附錄 B 指引說明控制措施的重點與實施方式</td></tr>
+    <tr><td>實務證據</td><td>是否知道稽核員會看哪些證據，並對應到正確條文</td></tr>
+    <tr><td>與 27001 差異</td><td>能否說清楚相同、不同與 42001 特有的部分</td></tr>
+    <tr><td>教學表達</td><td>結構、例子與說明是否讓學員聽得懂</td></tr>
+    <tr><td>應答能力</td><td>遇到追問能否準確回答，或坦承不確定並補充查證</td></tr>
+  </table>
+  <h3>通過與例外規則</h3>
+  <div class="rule ok"><b>通過</b>由 42001 PM 與 Training PM（以下稱兩位 PM）核准。</div>
+  <div class="rule warn"><b>未通過</b>只要任一位 PM 評為不及格，就要參加補強工作坊。</div>
+  <div class="rule warn"><b>補強上限</b>補強工作坊最多 2 次。</div>
+  <div class="rule ok"><b>特採</b>試講狀況非常良好，且經兩位 PM 核准，可不用走完四場，視同通過尚未進行的場次。</div>
+  <div class="rule warn"><b>暫停</b>兩次補強工作坊都未通過，先暫停培訓。<br>
+    例外：已通過 OB2，或經其中一位 PM 推薦。這兩種情況仍須部門主管核准才能繼續。</div>
+</section>
+
+<section id="faq">
+  <h2><span class="n">7</span>常見問題</h2>
+  <details><summary>沒有稽核員資格可以參加嗎？</summary><p>可以。稽核員資格是加分條件，不是門檻；能力要求與考核標準對所有人相同。</p></details>
+  <details><summary>四次讀書日是怎麼算的？</summary><p>每場工作坊前各 1 天，4 場共 4 天，另加最初的條文自習 2 天。</p></details>
+  <details><summary>只有一位 PM 評為不及格會怎樣？</summary><p>任一位 PM 評為不及格，都需要參加補強工作坊。</p></details>
+  <details><summary>表現很好可以少上幾場嗎？</summary><p>可以申請特採：須試講狀況非常良好，並經兩位 PM 核准。</p></details>
+  <details><summary>補強工作坊後還是沒通過呢？</summary><p>兩次補強都未通過會先暫停培訓；已通過 OB2 或經一位 PM 推薦者，可經部門主管核准後繼續。</p></details>
+  <details><summary>題庫可以只背答案嗎？</summary><p>不行。現場會抽題並追問，重點是理解條文、指引與實務證據。</p></details>
+</section>
+
+</main>
+<footer>本手冊內容為草案，日期與細節以排程公告為準</footer>
+
+<script type="text/plain" id="simsrc"><!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISO 42001 學員模擬室</title>
+<meta name="claude:search" content="給 ISO/IEC 42001 培訓講師使用的角色扮演練習工具。講師從初階、中階、高階三位虛擬學員中選一位，回答學員的 10 個提問，學員會依回答追問或換題，結束後產生講師評價與改善建議。類似模擬面試或教學演練系統。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* 版面：頂部標題列 + 三個畫面（選學員、問答室、評價報告），冷色紙面配深青色強調 */
+:root{--bg:#f2f5f6;--surface:#fff;--ink:#12212a;--muted:#566872;--line:#d3dce0;--accent:#0d5f73;--accent-ink:#fff;--tint:#e2eff2;--good:#1f7a4d;--warn:#9a5a06;--bad:#b3321f;--display:"Noto Serif TC","Songti TC",serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e171b;--surface:#152228;--ink:#e6eef1;--muted:#93a5ad;--line:#2a3b43;--accent:#5cc0d6;--accent-ink:#08222a;--tint:#183139;--good:#5ccf94;--warn:#e6b050;--bad:#f08a78;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e171b;--surface:#152228;--ink:#e6eef1;--muted:#93a5ad;--line:#2a3b43;--accent:#5cc0d6;--accent-ink:#08222a;--tint:#183139;--good:#5ccf94;--warn:#e6b050;--bad:#f08a78;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.7 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.3}p{margin:0}button,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line);background:var(--surface)}
+.top-in{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;gap:2px}
+.brand b{font-family:var(--display);font-size:1.2rem}
+.brand span{font-size:.85rem;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);white-space:nowrap}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--muted);display:inline-block}
+.chip.on i{background:var(--good)}.chip.off i{background:var(--warn)}
+main{max-width:1120px;margin:0 auto;padding:24px 20px 64px}
+.screen[hidden]{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:9px 18px;border-radius:8px;cursor:pointer;font-weight:500;min-height:42px}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.quiet{background:transparent;border-color:var(--line);color:var(--muted)}
+.btn:disabled{opacity:.45;cursor:not-allowed;filter:none}
+</style>
+<header class="top"><div class="top-in">
+  <div class="brand"><b>ISO 42001 學員模擬室</b><span>講師教學演練：三種程度的虛擬學員，10 題問答後取得評價</span></div>
+  <span class="chip" id="modeChip"><i></i><span>連線中…</span></span>
+</div></header>
+<main>
+
+<!-- 畫面一：選擇學員 -->
+<style>
+.lead{display:grid;gap:10px;max-width:70ch;margin-bottom:22px}
+.lead h1{font-size:1.9rem}
+.lead p{color:var(--muted)}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;font-size:.9rem;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.steps li::before{content:counter(s) "　";color:var(--accent);font-weight:700}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:900px){.pgrid{grid-template-columns:1fr}}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:14px;border-top:4px solid var(--accent)}
+.phead{display:flex;gap:12px;align-items:center}
+.av{width:48px;height:48px;border-radius:50%;background:var(--tint);color:var(--accent);display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:1.3rem;flex:none;border:1px solid var(--line)}
+.phead h2{font-size:1.15rem}.phead small{color:var(--muted);display:block;line-height:1.4}
+.lvl{margin-left:auto;font-size:.78rem;padding:2px 10px;border-radius:999px;background:var(--accent);color:var(--accent-ink);font-weight:700;white-space:nowrap}
+.meters{display:grid;gap:6px;font-size:.85rem}
+.meter{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.meter span:first-child{color:var(--muted)}
+.dots{display:flex;gap:4px}.dots b{width:16px;height:8px;border-radius:3px;background:var(--line)}.dots b.f{background:var(--accent)}
+.bio{font-size:.92rem}
+.pcard h3{font-size:.82rem;color:var(--muted);font-family:var(--body);font-weight:700;letter-spacing:.04em}
+.pcard ul{margin:4px 0 0;padding-left:1.1em;font-size:.9rem}
+.open{margin:4px 0 0;padding:10px 12px;border-left:3px solid var(--accent);background:var(--tint);font-size:.9rem;border-radius:0 8px 8px 0}
+.pcard .btn{margin-top:auto}
+.note{margin-top:18px;font-size:.88rem;color:var(--muted);max-width:80ch}
+</style>
+<section class="screen" id="screenPick">
+  <div class="lead">
+    <h1>選擇今天的學員</h1>
+    <p>三位學員對管理系統與 AI 的熟悉程度不同。選定學員與章節後，系統會隨機抽一個 AI 應用產業，由學員以該產業的情境提出第一題。您回答後，學員再依回答追問或轉到新主題。評分在第 10 題結束後才揭曉。</p>
+    <ol class="steps"><li>選擇學員</li><li>選擇 42001 章節</li><li>回答 10 個提問</li><li>查看評價與改善建議</li></ol>
+  </div>
+  <div class="pgrid" id="pgrid"></div>
+  <p class="note" id="pickNote"></p>
+</section>
+
+<!-- 畫面二：問答室 -->
+<style>
+.room{display:grid;grid-template-columns:290px minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:860px){.room{grid-template-columns:1fr}}
+.side{display:grid;gap:14px;position:sticky;top:12px}
+@media (max-width:860px){.side{position:static}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:10px}
+.panel h3{font-size:.82rem;font-family:var(--body);color:var(--muted);letter-spacing:.04em}
+.who{display:flex;gap:10px;align-items:center}.who b{display:block;font-family:var(--display)}.who small{color:var(--muted);line-height:1.4;display:block}
+.prog{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.prog i{height:8px;border-radius:3px;background:var(--line)}.prog i.d{background:var(--accent)}.prog i.c{background:var(--accent);opacity:.45;outline:2px solid var(--accent);outline-offset:1px}
+.plabel{font-size:.9rem;font-weight:700}
+.topics{margin:0;padding-left:1.1em;font-size:.85rem;color:var(--muted)}
+.topics li{margin:2px 0}
+.stage{display:grid;gap:14px;min-width:0}
+.feed{display:grid;gap:14px}
+.msg{max-width:92%;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface);display:grid;gap:8px;overflow-wrap:anywhere}
+.msg.s{justify-self:start;border-top-left-radius:2px}
+.msg.t{justify-self:end;background:var(--tint);border-color:transparent;border-top-right-radius:2px}
+.meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.78rem;color:var(--muted)}
+.tag{padding:1px 8px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+.tag.fu{color:var(--warn);border-color:var(--warn)}.tag.nt{color:var(--accent);border-color:var(--accent)}
+.react{color:var(--muted);font-size:.93rem;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+.msg p{white-space:pre-wrap}
+.und{justify-self:end;font-size:.8rem;color:var(--muted);display:flex;gap:6px;align-items:center;margin-top:-6px}
+.und b{padding:1px 8px;border-radius:999px;font-weight:500;border:1px solid currentColor}
+.und .u1{color:var(--good)}.und .u2{color:var(--warn)}.und .u3{color:var(--bad)}
+.think{justify-self:start;color:var(--muted);font-size:.92rem;display:flex;gap:6px;align-items:center}
+.think i{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:b 1s infinite ease-in-out}
+.think i:nth-child(2){animation-delay:.15s}.think i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,80%,100%{opacity:.2}40%{opacity:1}}
+.compose{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:10px}
+.compose label{font-size:.88rem;font-weight:700}
+.compose textarea{width:100%;min-height:150px;resize:vertical;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);line-height:1.7}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.row small{color:var(--muted)}
+.err{color:var(--bad);font-size:.88rem;min-height:1.2em}
+.endbox{background:var(--tint);border-radius:12px;padding:16px;display:grid;gap:10px;justify-items:start}
+</style>
+<style>
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:16px 0}
+.chbtn{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;display:grid;gap:2px;border-left:4px solid var(--accent)}
+.chbtn:hover{background:var(--tint)}.chbtn b{font-family:var(--display)}.chbtn span{font-size:.85rem;color:var(--muted)}
+.inds{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+</style>
+<section class="screen" id="screenChapter" hidden></section>
+<section class="screen" id="screenRoom" hidden>
+  <div class="room">
+    <aside class="side">
+      <div class="panel" id="sidePersona"></div>
+      <div class="panel"><h3>進度</h3><div class="prog" id="prog"></div><div class="plabel" id="plabel"></div></div>
+      <div class="panel"><h3>已討論主題</h3><ol class="topics" id="topics"></ol></div>
+      <div id="leaveBox"></div>
+    </aside>
+    <div class="stage">
+      <div class="feed" id="feed" aria-live="polite"></div>
+      <div class="compose" id="compose">
+        <label for="ans">您的回覆（像在課堂上回答學員那樣）</label>
+        <textarea id="ans" placeholder="直接輸入回答。可以舉例、引用條款編號，或反問學員。"></textarea>
+        <div class="err" id="err" role="alert"></div>
+        <div class="row">
+          <small id="cnt">0 字　Ctrl／⌘ + Enter 送出</small>
+          <div class="row" style="gap:8px">
+            <button class="btn quiet" id="btnEarly" type="button" hidden>提前結束並評價</button>
+            <button class="btn" id="btnSend" type="button">送出回覆</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 畫面三：評價報告 -->
+<style>
+.rep{display:grid;gap:18px}
+.hero{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+@media (max-width:640px){.hero{grid-template-columns:1fr;justify-items:center;text-align:center}}
+.ring{position:relative;width:150px;height:150px}
+.ring svg{width:150px;height:150px;transform:rotate(-90deg)}
+.ring .tr{stroke:var(--line)}.ring .fg{stroke:var(--accent);transition:stroke-dashoffset .8s}
+.ring .num{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font-family:var(--display);font-size:2.4rem;line-height:1}
+.ring .num small{font-family:var(--body);font-size:.8rem;color:var(--muted);margin-top:6px}
+.hero h2{font-size:1.5rem}.hero .sub{color:var(--muted);font-size:.9rem;margin:2px 0 10px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:820px){.cols{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;gap:10px;align-content:start}
+.card h3{font-size:1.1rem}
+.card ul{margin:0;padding-left:1.15em;display:grid;gap:6px}
+.dim{display:grid;grid-template-columns:7.5em 1fr 2.6em;gap:10px;align-items:center;font-size:.92rem}
+.dim .bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden}.dim .bar i{display:block;height:100%;background:var(--accent);border-radius:5px}
+.dim b{text-align:right;font-variant-numeric:tabular-nums}
+.hint{font-size:.82rem;color:var(--muted)}
+.imp{display:grid;gap:4px;padding:10px 12px;border-left:3px solid var(--warn);background:var(--bg);border-radius:0 8px 8px 0}
+.imp b{font-size:.98rem}.imp span{font-size:.9rem;color:var(--muted)}.imp em{font-style:normal;font-size:.92rem}
+.qlist{display:grid;gap:8px}
+details.q{background:var(--surface);border:1px solid var(--line);border-radius:10px}
+details.q summary{cursor:pointer;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;list-style:none}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::before{content:"▸";color:var(--muted)}details.q[open] summary::before{content:"▾"}
+.qn{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.vd{font-size:.78rem;padding:1px 9px;border-radius:999px;border:1px solid currentColor}
+.vd.adequate{color:var(--good)}.vd.partial{color:var(--warn)}.vd.inadequate{color:var(--bad)}
+.qbody{padding:2px 16px 16px;display:grid;gap:12px;font-size:.93rem}
+.qbody h4{margin:0 0 4px;font-size:.82rem;color:var(--muted);letter-spacing:.04em}
+.qbody p{white-space:pre-wrap;overflow-wrap:anywhere}.qbody ul{margin:0;padding-left:1.15em}
+.qbody .bad li{color:var(--bad)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.loading{padding:40px 20px;text-align:center;color:var(--muted)}
+</style>
+<section class="screen" id="screenReport" hidden></section>
+
+</main>
+
+<script>
+"use strict";
+/* ===== 小工具 ===== */
+const $ = (s, r = document) => r.querySelector(s);
+function h(tag, props, ...kids) {
+  const e = document.createElement(tag);
+  if (props) for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k === "class") e.className = v;
+    else if (k === "text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat()) { if (c == null || c === false) continue; e.append(c.nodeType ? c : document.createTextNode(String(c))); }
+  return e;
+}
+const clip = (s, n) => (s.length > n ? s.slice(0, n) + "…" : s);
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const clamp5 = v => Math.min(5, Math.max(1, Math.round(Number(v)) || 3));
+const asArr = (v, n = 4) => (Array.isArray(v) ? v.map(x => String(x).trim()).filter(Boolean).slice(0, n) : []);
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ===== 學員與題庫 ===== */
+const PERSONAS = [
+{
+  id: "novice", name: "林小安", level: "初階", iso: 1, ai: 2,
+  title: "行政專員，剛被指派協助導入",
+  bio: "從沒參與過 ISO 稽核，平常用 ChatGPT 寫信、整理會議紀錄。聽到縮寫和條款編號會卡住，會直接說「我不太懂」。",
+  scope: ["ISO 42001 是什麼、和我有什麼關係", "管理系統與 SOP 的差別", "條款 4 至 10 的白話意思", "員工使用生成式 AI 怎麼管"],
+  voice: "口語、直白、不使用專業術語；聽不懂會坦白說，會要求講師舉生活化的例子。",
+  persona: "28 歲，公司行政專員，被主管指派協助導入 ISO 42001。沒有做過任何 ISO 稽核，對管理系統完全陌生，只用過 ChatGPT 與 Copilot。提問都從生活經驗與工作困擾出發。",
+  react: {
+    adequate: ["喔，原來是這樣！我大概懂了，謝謝老師。", "這樣講我就有概念了，比我自己查資料清楚多了。"],
+    partial: ["嗯…我懂一半，有些地方還是有點模糊。", "好像懂了，可是細節我還抓不太住。"],
+    inadequate: ["抱歉老師，我還是霧煞煞，可以換個方式再說一次嗎？"]
+  },
+  seeds: [
+    { id: "n1", topic: "ISO 42001 是什麼", clause: "標準概述", q: "老師好，我是行政部的小安，公司要做 ISO 42001，但我只用過 ChatGPT。可以先用簡單的話告訴我，ISO 42001 到底是什麼嗎？跟我們用 AI 有什麼關係？",
+      ref: ["ISO/IEC 42001:2023 是 AI 管理系統（AIMS）標準", "規範組織如何有系統地管理 AI 的開發、提供與使用", "重點在治理、風險與責任，不是規定模型的技術細節", "可由第三方驗證，與 ISO 9001、27001 同屬管理系統標準"],
+      kw: ["管理系統|AIMS", "組織", "風險|治理|責任", "驗證|認證", "2023"] },
+    { id: "n2", topic: "認證不等於 AI 安全", clause: "驗證的意義", q: "如果我們通過 ISO 42001 認證，是不是就代表我們的 AI 一定很安全、不會出錯？",
+      ref: ["驗證的是管理系統，不是某個 AI 產品或模型", "證明組織有建立並運作流程去辨識與處理 AI 風險", "不保證零錯誤，仍需持續監督與改善", "稽核採抽樣，結論是合理保證"],
+      kw: ["管理系統", "不是|不代表|並非|不能保證", "流程|制度", "持續|改善", "風險"] },
+    { id: "n3", topic: "管理系統與 SOP 的差別", clause: "管理系統概念", q: "你說的「管理系統」，跟我們平常寫的 SOP 有什麼不一樣？是不是就是多寫一堆文件？",
+      ref: ["管理系統是相互關聯的一組要素：政策、目標、角色職責、流程、資源、稽核、改善", "以 PDCA 持續循環運作", "SOP 只是其中的程序文件", "文件是證據，重點是有執行並留下紀錄"],
+      kw: ["PDCA|循環", "政策", "目標", "稽核", "改善|持續", "紀錄|證據"] },
+    { id: "n4", topic: "組織背景與利害關係人", clause: "4.1–4.4", q: "條款一開始要講「組織背景」和「利害關係人」，這是要我們寫什麼？利害關係人是指誰啊？",
+      ref: ["4.1 了解組織與其環境，包含內外部議題與組織在 AI 上的角色", "4.2 利害關係人及其需求期望：客戶、員工、主管機關、受 AI 影響的個人", "4.3 決定 AIMS 範圍", "4.4 建立 AIMS"],
+      kw: ["內部|外部", "客戶", "法規|主管機關", "範圍", "4.2|4.1|4.3"] },
+    { id: "n5", topic: "AI 政策", clause: "5.2、A.2", q: "AI 政策要寫什麼？一定要寫很長、很正式嗎？老闆說要我先草擬一份。",
+      ref: ["由最高管理階層建立、核准並溝通", "與組織目標一致，包含符合要求與持續改善的承諾", "為 AI 目標提供框架", "可以精簡，重點是可執行、被理解、被傳達", "需文件化並讓相關方取得"],
+      kw: ["最高管理|高階|管理階層|老闆", "承諾", "目標", "溝通|傳達", "精簡|簡短|不用很長|不必很長"] },
+    { id: "n6", topic: "AI 風險與資安風險", clause: "6.1.2、Annex C", q: "老師說要做「AI 風險評鑑」，那跟資訊部做的資安風險有什麼不一樣？AI 風險是指機器人會失控嗎？",
+      ref: ["AI 風險包含偏見歧視、透明與可解釋性、穩健性、隱私、安全、責任歸屬等", "同時考慮對組織與對個人、社會的影響", "Annex C 提供 AI 目標與風險來源的參考", "可與資安風險評鑑整合，但面向更廣"],
+      kw: ["偏見|歧視", "透明|可解釋", "隱私", "資安|安全", "Annex C|附錄C", "影響"] },
+    { id: "n7", topic: "適用性聲明與 Annex A", clause: "6.1.3、Annex A", q: "我聽到有人說要做「適用性聲明」，還有個附錄 A 有很多控制措施，是每一條都要做嗎？",
+      ref: ["Annex A 有 9 個控制目標、38 項控制措施", "依風險處理結果選擇控制措施，可排除但要說明理由", "適用性聲明（SoA）列出必要控制、是否實施與理由", "Annex B 為實施指引"],
+      kw: ["38", "9|九", "風險", "排除|不適用", "理由", "SoA|適用性聲明"] },
+    { id: "n8", topic: "員工使用生成式 AI", clause: "A.9、A.3、7.3", q: "同事常自己用 ChatGPT 或 Copilot 寫東西，這也要管嗎？要怎麼管？總不能全部禁止吧？",
+      ref: ["使用 AI 系統也在管理範圍內（A.9 負責任使用）", "訂定可接受使用規則與核准工具清單", "資料分級，禁止輸入機密與個資", "教育訓練與認知（7.3）", "監督與事件通報"],
+      kw: ["規則|政策|規範", "機密|個資|資料", "訓練|教育", "清單|核准", "A.9|負責任"] },
+    { id: "n9", topic: "稽核會問什麼、要準備什麼", clause: "7.5、9.2、驗證流程", q: "到時候稽核員來了，會問什麼？我們要準備什麼東西給他看？",
+      ref: ["稽核員蒐集客觀證據：文件化資訊與紀錄、訪談、現場觀察", "依條款與 SoA 抽樣", "需要運作紀錄：風險評鑑、管理審查、內部稽核、訓練、事件處理", "兩階段：第一階段文件審查、第二階段實施有效性；每年監督、三年再驗證"],
+      kw: ["證據", "紀錄|文件", "抽樣", "內部稽核", "管理審查", "第一階段|Stage 1|兩階段"] },
+    { id: "n10", topic: "只採購外部 AI 服務", clause: "4.1、A.10", q: "我們公司沒有自己開發 AI，都是買外面的服務，像雲端的 AI 工具。這樣還需要符合 ISO 42001 嗎？",
+      ref: ["仍適用：組織可以是 AI 的使用者等角色", "A.10 第三方與客戶關係：供應商評估、責任分配、合約", "要確認供應商的透明度與風險", "自身使用端的責任（A.9）仍在"],
+      kw: ["使用者|使用|user", "供應商|第三方", "合約|責任", "A.10", "適用|需要"] }
+  ]
+},
+{
+  id: "mid", name: "陳建宏", level: "中階", iso: 4, ai: 3,
+  title: "資安部經理，ISO 27001 主導稽核員",
+  bio: "主導過 ISO 9001 與 27001 導入，熟悉風險評鑑與適用性聲明。懂機器學習的基本概念，但對偏見度量與 AI 倫理不熟。",
+  scope: ["與 27001 的整合與差異", "風險評鑑與影響評估", "Annex A 控制選擇、資料治理", "第三方與供應商、管理審查、矯正措施"],
+  voice: "專業、務實，關心導入成本與稽核員會怎麼看，習慣用 27001 做類比，會追問可驗證的證據。",
+  persona: "40 歲，資安部經理，持有 ISO 27001 主導稽核員資格，主導過 ISO 9001、27001 導入，熟悉 Annex SL、風險評鑑、SoA、內部稽核。懂機器學習基本概念，對 AI 倫理、公平性度量不熟。關心與現有 ISMS 整合、導入成本與稽核判定。",
+  react: {
+    adequate: ["這個我可以對應到 27001 的做法，清楚了。", "OK，這樣我知道稽核時該準備什麼證據了。"],
+    partial: ["大方向我懂，但實務上怎麼落地、稽核員怎麼看，還不夠具體。", "你的說法有一部分我可以接受，但我想確認邊界在哪裡。"],
+    inadequate: ["這個說法我有疑慮，跟我理解的條文好像不太一致，可以再確認一下嗎？"]
+  },
+  seeds: [
+    { id: "m1", topic: "與 27001 的結構異同與整合", clause: "Annex SL、4–10", q: "我們已經有 ISO 27001。42001 同樣是 Annex SL 結構，哪些條款可以直接沿用 ISMS 的機制，哪些是 AIMS 特有、必須新增的？整合稽核可行嗎？",
+      ref: ["相同高階結構 4–10，可共用文件管制、內部稽核、管理審查、矯正措施、持續改善", "AIMS 特有：AI 政策、AI 系統影響評估（6.1.4、8.4）、AI 風險來源、生命週期與資料治理控制", "整合稽核可行，但稽核員需具備 AI 能力", "風險方法需擴充到對個人與社會的影響"],
+      kw: ["Annex SL|高階結構|HLS", "文件|內部稽核|管理審查", "影響評估|impact", "生命週期", "整合"] },
+    { id: "m2", topic: "風險評鑑與影響評估的差異", clause: "6.1.2、6.1.4、8.2、8.4", q: "6.1.2 的 AI 風險評鑑和 6.1.4 的 AI 系統影響評估，兩者差在哪？能不能用同一份表單做完？",
+      ref: ["風險評鑑聚焦對組織目標的風險", "影響評估聚焦 AI 系統對個人、群體與社會的後果", "兩者輸入互相參照，結果可相互影響", "可整合流程但視角不同，需分別記錄", "6.1.x 為規劃，8.2、8.4 為執行"],
+      kw: ["個人|群體|社會", "組織", "6.1.4|8.4", "6.1.2|8.2", "不同|差異|區分"] },
+    { id: "m3", topic: "Annex A 與 SoA 的選擇", clause: "6.1.3、Annex A/B", q: "Annex A 有 38 個控制措施，我們是內部使用 AI 的金融後勤單位。SoA 要怎麼選？可以排除哪些？稽核員會怎麼挑戰排除理由？",
+      ref: ["依風險處理與法規合約要求決定必要控制，再與 Annex A 比對確認沒有遺漏", "排除需有理由且與風險評鑑一致", "Annex A 並非窮盡，可有額外控制", "稽核員檢視風險評鑑、處理、SoA 的一致性與運作證據", "不開發 AI 時 A.6、A.7 部分可能不適用，但使用與第三方控制仍相關"],
+      kw: ["風險評鑑|風險處理", "排除", "理由", "一致", "遺漏|額外|附加|其他控制"] },
+    { id: "m4", topic: "AI 生命週期控制", clause: "A.6、8.1", q: "A.6 的 AI 系統生命週期，從需求到退役，稽核時我預期要看到哪些文件化資訊與紀錄？驗證與確認（V&V）要做到什麼程度？",
+      ref: ["A.6.1 負責任開發目標與流程；A.6.2 需求、設計文件、驗證與確認、部署、運作與監控、技術文件、事件日誌", "需求含倫理與法規需求；V&V 準則與結果有紀錄（效能、公平性、穩健性）", "部署前審核、變更管理、漂移監控、日誌保存", "程度依風險與影響分級"],
+      kw: ["需求", "驗證|V&V|測試", "部署", "監控", "日誌|log", "技術文件|文件"] },
+    { id: "m5", topic: "資料治理與來源證明", clause: "A.7、A.4.3", q: "資料是 AI 的核心，A.7 要求管理資料品質和來源。實務上要怎麼證明訓練資料的 provenance 和品質？跟我們的資料分類有什麼關係？",
+      ref: ["A.7.2 至 A.7.6：資料管理流程、取得、品質、來源、準備", "記錄來源、取得合法性與授權、lineage、清洗與標註流程", "品質指標：完整性、正確性、代表性、偏差檢查", "與資料分類及個資保護整合", "A.4.3 資料資源要文件化"],
+      kw: ["來源|provenance", "品質", "偏差|代表性", "授權|合法", "lineage|血緣|追溯", "分類|個資"] },
+    { id: "m6", topic: "影響評估的執行與頻率", clause: "8.4、A.5", q: "AI 系統影響評估要由誰來做？什麼時候要重做？是每個 AI 系統都要做嗎？",
+      ref: ["依風險與使用情境，組織定義觸發條件與範圍", "跨部門參與：業務、法務、資安、資料科學、受影響方代表", "時機：導入前、重大變更、使用情境改變、事件發生後、定期", "A.5.2 至 A.5.5：流程、文件、對個人群體與社會的影響", "結果需保存並回饋到設計與運作決策"],
+      kw: ["跨部門|多方|團隊", "重大變更|變更", "事件", "定期|週期", "個人|群體|社會", "文件|保存"] },
+    { id: "m7", topic: "第三方 LLM 的責任劃分", clause: "A.10、A.9、4.1", q: "我們用外部大型語言模型的 API 做客服助理。出了問題責任怎麼劃分？A.10 要我們對供應商做到什麼程度？",
+      ref: ["先界定組織角色與責任界線", "A.10.2 責任分配、A.10.3 供應商、A.10.4 客戶", "合約：資料使用與保留、不用於訓練、SLA、事件通知、稽核權", "自身整合層的測試、提示詞與護欄、監控仍是自己的責任", "盡責調查與持續監督"],
+      kw: ["角色|提供者|使用者", "合約", "供應商", "事件", "責任", "監控|監督"] },
+    { id: "m8", topic: "管理審查與 AI 績效指標", clause: "9.1、9.3", q: "管理審查（9.3）要放什麼進去？除了傳統的稽核結果，AI 特有的績效指標有哪些可以追蹤？",
+      ref: ["9.3 輸入：前次行動、議題變化、AIMS 績效（不符合、量測、稽核結果、目標達成）、利害關係人回饋、風險與機會", "AI 指標：效能漂移、偏差與公平性指標、誤判率、申訴、AI 事件數、影響評估完成率", "輸出：改善機會、變更需求、資源決策"],
+      kw: ["輸入", "輸出|決議|決策", "偏差|公平", "drift|漂移|效能", "事件|申訴", "稽核結果|不符合"] },
+    { id: "m9", topic: "範圍界定與組織角色", clause: "4.3、4.1", q: "AIMS 範圍要怎麼界定？只涵蓋某個產品線可以嗎？而且我們同時是 AI 的提供者也是使用者，這會影響範圍嗎？",
+      ref: ["範圍依內外部議題、利害關係人要求、介面與依賴界定，且需文件化", "可限縮到特定產品或部門，但不可為迴避而排除影響 AIMS 目標的 AI 系統", "角色（提供者、生產者、客戶、合作夥伴、使用者）決定適用的控制與責任", "範圍聲明要明確邊界與例外理由"],
+      kw: ["範圍", "文件化|文件", "介面|依賴", "角色", "提供者|使用者", "邊界|排除"] },
+    { id: "m10", topic: "不符合與矯正措施", clause: "10.2、A.8", q: "假設上線的模型被客訴對特定族群有歧視性輸出，這算不符合事項還是事件？按 10.2 該怎麼走？",
+      ref: ["先控制與修正：遏止、通知、補救並處理後果", "查明根因：資料、模型、使用情境、流程缺口", "評估是否有類似問題，實施矯正措施並驗證有效性", "更新風險評鑑與影響評估，必要時修訂控制", "保留紀錄，依 A.8 向利害關係人溝通事件"],
+      kw: ["根因", "矯正", "遏止|修正|控制", "影響評估|風險評鑑", "紀錄", "通報|通知|溝通"] }
+  ]
+},
+{
+  id: "expert", name: "張博文 博士", level: "高階", iso: 5, ai: 5,
+  title: "驗證機構主導稽核員、AI 治理顧問",
+  bio: "持有 ISO 9001、27001、27701、42001 主導稽核員資格，輔導過金融與醫療產業，熟悉 EU AI Act 與 NIST AI RMF。不接受籠統回答。",
+  scope: ["27001 與 27701 的整合", "23894、42005、42006 等相關標準", "EU AI Act 對照", "金融、醫療與生成式 AI 的 domain 落地", "稽核判斷與邊界案例"],
+  voice: "精準、有挑戰性；常直接引用條款與其他標準，會追問邊界條件與稽核判斷，對籠統回答會要求具體。",
+  persona: "52 歲，驗證機構的主導稽核員兼 AI 治理顧問，持有 ISO 27001、27701、9001、42001 主導稽核員資格，輔導過金融與醫療產業，熟悉 EU AI Act、ISO/IEC 23894、42005、42006、5338、NIST AI RMF。習慣追問邊界案例與稽核證據，會把問題延伸到其他標準與產業法規。",
+  react: {
+    adequate: ["這個回答站得住腳，邏輯也完整。", "OK，這個切入點正確。我們再往下一個面向。"],
+    partial: ["方向沒錯，但還停在原則層級。我需要的是條款層級的依據。", "你漏掉了一個關鍵的邊界條件，這在稽核現場會被追問。"],
+    inadequate: ["這個說法我不能同意，和標準的定位有落差，請你再想想。"]
+  },
+  seeds: [
+    { id: "e1", topic: "與 27701、DPIA 的整合", clause: "27001、27701、42001", q: "AI 訓練資料常含個資。42001 的資料控制與影響評估，與 27701 的 PIMS 及 DPIA 該怎麼整合才不重複？個資的 controller／processor 角色與 AI 角色又怎麼對映？",
+      ref: ["共用 Annex SL，可建立整合管理系統", "個資議題在 42001 以風險、影響評估與資料控制（A.7）涵蓋，但不取代 27701 對個資保護的要求", "DPIA 與 AI 影響評估輸入重疊，但後者範圍更廣：公平、安全、社會影響", "controller／processor 與 AI provider／deployer 是不同維度的角色", "ISO/IEC 27701:2025 已可獨立驗證（建議查證）"],
+      kw: ["DPIA", "27701", "controller|processor|控制者|處理者", "影響評估", "整合", "角色"] },
+    { id: "e2", topic: "23894、31000 與 42001 的關係", clause: "6.1.2、8.2、23894", q: "42001 是要求事項，23894 與 31000 是指引。稽核時三者怎麼看待？如果組織沒有採用 23894 的流程，稽核員能不能據此開不符合？",
+      ref: ["42001 是可驗證的要求事項；23894、31000 是指引，不可驗證", "稽核依據是 42001 條款（6.1.2、6.1.3、8.2、8.3）", "組織可自選方法，但要證明結果一致、有效、可比較", "不得僅因未採用 23894 而開不符合"],
+      kw: ["指引|guidance", "要求|shall", "不能|不可|不得", "6.1.2|8.2", "方法"] },
+    { id: "e3", topic: "42006 與稽核能力、人天", clause: "42006、17021-1", q: "ISO/IEC 42006 對驗證機構的要求，相對一般的 17021-1 有什麼新增重點？稽核團隊能力與稽核人天，AI 的哪些因素會讓你調整？",
+      ref: ["42006 補充 17021-1，規範提供 AIMS 稽核與驗證的機構要求", "稽核團隊需兼具管理系統與 AI 技術、應用領域能力，必要時加入技術專家", "影響人天的因素：AI 系統數量與複雜度、風險與影響程度、組織角色、自行開發或採購、資料敏感度、法規環境", "整合稽核可酌減，但需有依據"],
+      kw: ["17021", "能力", "技術專家|專家", "複雜|風險", "角色", "時間|人天"] },
+    { id: "e4", topic: "EU AI Act 與 42001", clause: "AI Act、協調標準", q: "客戶說有 42001 認證就等於符合 EU AI Act 高風險系統的要求，這個說法對嗎？42001 在合規策略中的定位是什麼？",
+      ref: ["不能直接等同：42001 並非歐盟協調標準", "AI Act 對高風險系統要求符合性評估、技術文件、風險管理系統、資料治理、人為監督、準確性等", "42001 可作為治理基礎與證據來源，部分內容重疊", "仍須依 provider／deployer 角色與風險等級完成法定義務", "協調標準由 CEN-CENELEC JTC 21 制定"],
+      kw: ["不能|不等於|不代表", "協調標準|harmonised|harmonized", "JTC 21|CEN", "provider|提供者|deployer", "符合性評估|conformity"] },
+    { id: "e5", topic: "金融：信用評分模型", clause: "A.5–A.7、模型風險管理", q: "以銀行的信用評分模型為例，模型風險管理（如 SR 11-7 的概念）跟 42001 的 A.5、A.6、A.7 怎麼對應？公平性與可解釋性在稽核上能抽什麼證據？",
+      ref: ["模型風險管理（開發、驗證、獨立審查、治理、持續監控）對應 A.6 與 6.1、8.x", "A.7 資料品質與偏差；A.5 針對個人（信用機會）的影響評估", "可解釋性：A.8 提供資訊給使用者與受影響者，A.6 技術文件", "證據：群體核准率差異等公平性指標、挑戰者模型、驗證報告、監控與再訓練紀錄、申訴處理", "42001 補足治理與持續性，金融法規另有要求"],
+      kw: ["獨立驗證|驗證|validation", "公平", "可解釋", "監控", "偏差|bias", "A.5|A.6|A.7"] },
+    { id: "e6", topic: "醫療：AI 輔助診斷（SaMD）", clause: "13485、62304、14971", q: "AI 輔助診斷屬醫療器材軟體（SaMD）。13485、62304、14971 與 42001 如何分工？組織要不要同時導入？有哪些重複與衝突？",
+      ref: ["13485 為醫療器材品質管理並對應法規符合；14971 風險管理；62304 軟體生命週期", "42001 補足 AI 特有治理：資料、偏差、可解釋性、影響評估、持續學習與漂移", "42001 不取代醫療器材查驗登記與上市許可", "整合點：生命週期（62304 對 A.6）、風險（14971 對 6.1.2）", "臨床驗證與上市後監督須符合法規"],
+      kw: ["13485", "14971", "62304", "生命週期", "法規|查驗登記", "偏差|漂移|資料"] },
+    { id: "e7", topic: "生成式 AI 的控制落地", clause: "A.6、A.7、A.9、A.10、27001", q: "針對 LLM 應用（RAG 客服）的幻覺、提示注入與資料外洩，你會如何在 AIMS 裡落地？跟 27001 的控制措施與 OWASP LLM Top 10 怎麼搭配？",
+      ref: ["在風險評鑑辨識 LLM 特有風險：幻覺、prompt injection、資料外洩、越權、供應鏈", "對應 A.6 驗證與監控、A.9 使用範圍與人為監督、A.7 資料、A.8 對使用者揭露、A.10 第三方", "27001 的存取控制、日誌、供應商、安全開發作為底層", "OWASP LLM Top 10 是威脅與測試參考，不是標準要求", "紅隊測試、護欄、人工審核、事件流程與持續評估指標"],
+      kw: ["提示注入|prompt injection", "幻覺", "OWASP", "27001", "紅隊|red team|測試", "人為監督|人工|human"] },
+    { id: "e8", topic: "持續學習模型的變更管理", clause: "6.3、A.6", q: "對會持續學習或頻繁更新的模型，變更管理與影響評估如何避免成為形式？什麼條件下必須重做影響評估？6.3、A.6 與監控要怎麼串？",
+      ref: ["6.3 變更的規劃：AIMS 變更需受控；A.6 部署與變更；監控漂移", "定義變更分級與觸發條件：資料分布、用途、模型架構、效能門檻、使用者族群", "自動化監控、閾值警報、回退機制", "重大變更觸發重新驗證與影響評估；小變更走輕量審查並留紀錄", "避免形式：決策與證據可追溯、一致"],
+      kw: ["6.3", "變更", "drift|漂移", "門檻|閾值|觸發", "回退|rollback", "驗證|影響評估"] },
+    { id: "e9", topic: "稽核判斷：文件有但無效", clause: "8.4、6.1.4、7.3、5.3", q: "稽核時發現組織有影響評估文件，但訪談發現開發團隊不知道、結果也沒回饋到設計。你會怎麼判定？開什麼等級、引用哪個條款、怎麼取證？",
+      ref: ["有文件不等於有效，要檢視是否實施並產生效果", "取證：多角色訪談、抽樣系統、從紀錄追到設計決策、變更單、會議紀錄", "可能涉及 8.4、6.1.4、7.3、7.4、5.3 與 A.5", "依範圍與嚴重度決定重大或輕微不符合，陳述客觀事實並與受稽者確認", "若為系統性失效，可能判重大"],
+      kw: ["訪談", "抽樣", "客觀證據|證據", "8.4|6.1.4", "不符合", "有效性|有效|實施"] },
+    { id: "e10", topic: "AI 供應鏈的角色與合約", clause: "A.10、A.8、4.1", q: "AI 供應鏈中，基礎模型提供者、整合商、部署者各自適用 42001 的哪些義務？合約與資訊揭露（model card、system card）如何支撐 A.10 與 A.8，稽核上怎麼驗證？",
+      ref: ["依角色界定責任：提供者負責設計、資料、驗證與文件揭露；整合商負責整合與測試；部署者負責使用情境、監督與通報", "A.10.2 至 A.10.4 責任分配、供應商與客戶", "A.8 對使用者與利害關係人的資訊", "model card、system card：效能限制、已知風險、資料使用條款", "稽核驗證：供應商評鑑、合約條款、收到的文件被用於風險評鑑的證據、事件通報演練"],
+      kw: ["提供者|整合商|部署者|deployer", "A.10", "A.8", "model card|system card", "合約", "證據|評鑑"] }
+  ]
+}];
+
+const DIMS = [
+  { k: "accuracy", label: "正確性", w: 0.30, desc: "條款與概念是否正確" },
+  { k: "completeness", label: "完整性", w: 0.20, desc: "是否涵蓋該題的關鍵要點" },
+  { k: "clarity", label: "清晰度", w: 0.15, desc: "結構與表達是否易懂" },
+  { k: "level_fit", label: "程度適配", w: 0.20, desc: "用語與深度是否貼合學員" },
+  { k: "depth", label: "深度與延伸", w: 0.15, desc: "實例、證據、跨標準與產業連結" }
+];
+const FIT_HINT = {
+  novice: "初階學員：白話、有生活化例子、不丟出未解釋的縮寫。",
+  mid: "中階學員：能類比 27001 實務，說明稽核會看的證據與落地做法。",
+  expert: "高階學員：有條款依據、邊界條件、跨標準（27001、27701、23894、AI Act）與產業 domain 連結。"
+};
+const FACTS = `標準事實備忘（供評分參考；不確定的細節請標為「建議查證」，不要武斷判錯）：
+- ISO/IEC 42001:2023（2023 年 12 月發布）是 AI 管理系統（AIMS）要求事項，可供第三方驗證，採 Annex SL 高階結構，條款 4 至 10。
+- 4 組織背景（4.1 議題與組織角色、4.2 利害關係人、4.3 範圍、4.4 AIMS）；5 領導（5.2 AI 政策、5.3 角色職責）；6 規劃（6.1.2 AI 風險評鑑、6.1.3 AI 風險處理與適用性聲明、6.1.4 AI 系統影響評估、6.2 AI 目標、6.3 變更規劃）；7 支援（7.2 能力、7.3 認知、7.4 溝通、7.5 文件化資訊）；8 運作（8.1、8.2 風險評鑑、8.3 風險處理、8.4 AI 系統影響評估）；9 績效評估（9.1 監督量測、9.2 內部稽核、9.3 管理審查）；10 改善（10.1 持續改善、10.2 不符合與矯正措施）。
+- Annex A 共 9 個控制目標、38 項控制措施：A.2 AI 政策、A.3 內部組織、A.4 AI 系統資源、A.5 AI 系統影響評估、A.6 AI 系統生命週期、A.7 AI 系統資料、A.8 利害關係人資訊、A.9 AI 系統使用、A.10 第三方與客戶關係。Annex B 實施指引、Annex C AI 相關目標與風險來源、Annex D 跨領域與產業使用。
+- 相關標準：ISO/IEC 22989（概念與術語）、23894（AI 風險管理指引）、42005（AI 系統影響評估指引）、5338（AI 系統生命週期流程）、38507（治理影響）、42006（驗證機構要求，補充 17021-1）。以上指引類標準不可驗證。
+- ISO/IEC 27001:2022 附錄 A 有 93 項控制措施；ISO/IEC 27701 為隱私資訊管理（PIMS），2025 版已可獨立使用（建議查證）。
+- EU AI Act（Regulation (EU) 2024/1689）採風險分級；42001 並非歐盟協調標準，不能自動等同符合性。`;
+
+/* ===== 狀態 ===== */
+const S = { persona: null, turns: [], cur: null, used: new Set(), busy: false, finished: false };
+let sampleP = null, sampleFn = null, sampleState = "pending", dl = null;
+
+function initCaps() {
+  if (typeof claude === "undefined" || !claude.use) { sampleState = "off"; setChip(); return; }
+  sampleP = claude.use("sample").then(f => { sampleFn = f; sampleState = f ? "on" : "off"; setChip(); return f; }).catch(() => { sampleState = "off"; setChip(); return null; });
+  claude.use("downloads").then(d => { dl = d; }).catch(() => {});
+}
+function setChip() {
+  const c = $("#modeChip"); c.className = "chip " + (sampleState === "on" ? "on" : sampleState === "off" ? "off" : "");
+  c.querySelector("span").textContent = sampleState === "on" ? "AI 學員已連線" : sampleState === "off" ? "離線題庫模式" : "連線中…";
+  $("#pickNote").textContent = sampleState === "off"
+    ? "目前無法連線 AI：學員會依固定題庫依序提問，評分改為關鍵字比對，僅供參考。重新整理頁面可再試一次連線。"
+    : "AI 學員會依您的回答動態追問或換題，並對照 42001 條文評分。第一次送出時，系統可能會請您同意讓頁面呼叫 Claude。";
+}
+async function getSample() {
+  if (sampleFn) return sampleFn;
+  if (!sampleP || sampleState === "off") return null;
+  return Promise.race([sampleP, new Promise(r => setTimeout(() => r(null), 4000))]);
+}
+const findSeed = id => (S.persona && id ? S.persona.seeds.find(s => s.id === id) : null);
+
+/* ===== 畫面一：選學員 ===== */
+function dots(n) { return h("span", { class: "dots", "aria-label": n + " / 5" }, [1, 2, 3, 4, 5].map(i => h("b", { class: i <= n ? "f" : "" }))); }
+function renderPick() {
+  const g = $("#pgrid"); g.textContent = "";
+  for (const p of PERSONAS) {
+    g.append(h("article", { class: "pcard" },
+      h("div", { class: "phead" }, h("div", { class: "av", "aria-hidden": "true" }, p.name[0]), h("div", null, h("h2", { text: p.name }), h("small", { text: p.title })), h("span", { class: "lvl", text: p.level })),
+      h("div", { class: "meters" }, h("div", { class: "meter" }, h("span", { text: "ISO 管理系統" }), dots(p.iso)), h("div", { class: "meter" }, h("span", { text: "AI 知識" }), dots(p.ai))),
+      h("p", { class: "bio", text: p.bio }),
+      h("div", null, h("h3", { text: "預期提問範圍" }), h("ul", null, p.scope.map(s => h("li", { text: s })))),
+      h("button", { class: "btn", type: "button", onclick: () => openChapter(p.id) }, "選擇 " + p.name.split(" ")[0] + "，下一步選章節")));
+  }
+  setChip();
+}
+function show(id) { for (const s of document.querySelectorAll(".screen")) s.hidden = s.id !== id; window.scrollTo(0, 0); }
+
+/* ===== 畫面二：問答室 ===== */
+const INDUSTRIES = [
+  { name: "醫療院所", ctx: "院內正在使用 AI 輔助影像判讀與病歷摘要。", eg: "影像輔助判讀、病歷摘要、臨床決策支援" },
+  { name: "製造業", ctx: "產線上用 AI 做瑕疵檢測與設備預測性維護。", eg: "AOI 瑕疵檢測、預測性維護、排程最佳化" },
+  { name: "大專院校", ctx: "學校有學生使用生成式 AI 寫作業，也有 AI 輔助招生與學習預警。", eg: "生成式 AI 教學、招生評審、學習成效預警" },
+  { name: "金融業（銀行）", ctx: "我們用 AI 做信用評分、反洗錢偵測與智慧客服。", eg: "信用評分、反洗錢、智慧客服、理財推薦" },
+  { name: "保險業", ctx: "我們用 AI 做核保評估、理賠詐欺偵測與保戶客服。", eg: "自動核保、理賠詐欺偵測、保費定價" },
+  { name: "公務機關", ctx: "機關正評估用 AI 處理民眾陳情分類、公文摘要與智慧客服。", eg: "陳情分類、公文摘要、公共服務客服、資料開放" },
+  { name: "零售電商", ctx: "我們用 AI 做商品推薦、動態定價與客服機器人。", eg: "推薦系統、動態定價、客服機器人" },
+  { name: "物流運輸", ctx: "我們用 AI 做路線最佳化、需求預測與倉儲自動化。", eg: "路線規劃、需求預測、自駕或輔助駕駛" }
+];
+const rxN = n => new RegExp("(^|[、–，\\s])" + n + "\\.\\d");
+const CHAPTERS = [
+  { id: "ov", label: "標準概述與驗證", sub: "範圍、管理系統概念、認證的意義", re: /標準概述|驗證|管理系統概念/ },
+  { id: "c4", label: "第 4 章 組織背景", sub: "4.1 議題與角色、4.2 利害關係人、4.3 範圍", re: rxN(4) },
+  { id: "c5", label: "第 5 章 領導", sub: "5.2 AI 政策、5.3 角色與職責", re: rxN(5) },
+  { id: "c6", label: "第 6 章 規劃", sub: "6.1 風險評鑑與處理、影響評估、目標、變更", re: rxN(6) },
+  { id: "c7", label: "第 7 章 支援", sub: "資源、能力、認知、溝通、文件化資訊", re: rxN(7) },
+  { id: "c8", label: "第 8 章 運作", sub: "8.2 風險評鑑、8.3 風險處理、8.4 影響評估", re: rxN(8) },
+  { id: "c9", label: "第 9 章 績效評估", sub: "監督量測、內部稽核、管理審查", re: rxN(9) },
+  { id: "c10", label: "第 10 章 改善", sub: "持續改善、不符合與矯正措施", re: rxN(10) },
+  { id: "aa", label: "附錄 A 控制措施", sub: "A.2 至 A.10，另含 Annex B、C、D", re: /A\.\d|Annex/ }
+];
+const seedsFor = (p, ch) => p.seeds.filter(s => ch.re.test(s.clause));
+
+function openChapter(pid) {
+  const p = PERSONAS.find(x => x.id === pid), el = $("#screenChapter"); el.textContent = "";
+  el.append(h("div", { class: "lead" },
+    h("button", { class: "btn quiet", type: "button", style: "justify-self:start", onclick: () => show("screenPick") }, "← 重新選擇學員"),
+    h("h1", { text: "選擇討論章節" }),
+    h("p", { text: "學員：" + p.name + "（" + p.level + "）。第一題會落在您選的章節，並隨機抽一個 AI 應用產業作為情境，後續追問與換題也會盡量維持在該產業與章節附近。" }),
+    h("div", { class: "inds" }, INDUSTRIES.map(i => h("span", { class: "chip", text: i.name })))),
+    h("div", { class: "chgrid" }, CHAPTERS.map(c => h("button", { class: "chbtn", type: "button", onclick: () => startSession(pid, c.id) }, h("b", { text: c.label }), h("span", { text: c.sub })))));
+  show("screenChapter");
+}
+function localFirst() {
+  const p = S.persona, pool = seedsFor(p, S.chapter), seed = pool.length ? pick(pool) : pick(p.seeds);
+  return { q: "我在" + S.ind.name + "工作，" + S.ind.ctx + seed.q, topic: seed.topic, clause: seed.clause, kind: "first", seedId: seed.id, reaction: "" };
+}
+function buildFirstPrompt() {
+  const p = S.persona, ch = S.chapter, pool = seedsFor(p, ch);
+  return `你正在扮演 ISO/IEC 42001:2023 培訓課程的虛擬學員「${p.name}」。
+【角色設定】${p.persona}
+【說話風格】${p.voice}
+${FACTS}
+
+【任務】講師選定的章節範圍是「${ch.label}（${ch.sub}）」，隨機抽到的產業是「${S.ind.name}」，常見 AI 應用有：${S.ind.eg}。
+請以你的角色身分，提出整場問答的第一個問題：
+- 問題必須落在所選章節範圍內，並帶入該產業的具體 AI 應用情境（說出你的工作場景），不要只問空泛定義。
+- 難度與用語符合你的程度；只問一件事，150 字以內，使用繁體中文與你的口吻。
+${pool.length ? "可參考的題庫主題（可改寫，也可自行發揮，seed_id 填最接近者或 null）：\n" + pool.map(s => `- ${s.id}｜${s.topic}｜${s.clause}`).join("\n") : ""}
+只輸出一個 JSON 物件：{"topic":"主題簡稱","clause":"相關條款","question":"","seed_id":"題庫id或null"}`;
+}
+async function firstQuestion() {
+  let sample = null; try { sample = await getSample(); } catch (e) { }
+  if (sample) {
+    try {
+      const out = await sample(buildFirstPrompt(), { cache: false, modelTier: "default" }), j = parseJSON(out && out.text);
+      if (j && String(j.question || "").trim()) {
+        const sid = S.persona.seeds.some(s => s.id === j.seed_id) ? j.seed_id : null;
+        return { q: String(j.question).trim(), topic: String(j.topic || S.chapter.label).slice(0, 30), clause: String(j.clause || "").slice(0, 40), kind: "first", seedId: sid, reaction: "" };
+      }
+    } catch (e) { }
+  }
+  return localFirst();
+}
+let sid = 0;
+async function startSession(pid, chid) {
+  const p = PERSONAS.find(x => x.id === pid), ch = CHAPTERS.find(x => x.id === chid), mine = ++sid;
+  Object.assign(S, { persona: p, chapter: ch, ind: pick(INDUSTRIES), turns: [], used: new Set(), cur: null, busy: true, finished: false, report: null });
+  leaveAsk = false; $("#ans").value = ""; $("#err").textContent = "";
+  const sp = $("#sidePersona"); sp.textContent = "";
+  sp.append(h("h3", { text: "目前學員" }), h("div", { class: "who" }, h("div", { class: "av", text: p.name[0] }), h("div", null, h("b", { text: p.name }), h("small", { text: p.level + "｜" + p.title }))),
+    h("div", { class: "inds", style: "margin:0" }, h("span", { class: "chip", text: ch.label }), h("span", { class: "chip", text: S.ind.name })),
+    h("p", { class: "hint", style: "font-size:.85rem;color:var(--muted)", text: p.voice }));
+  show("screenRoom"); renderRoom();
+  const first = await firstQuestion();
+  if (mine !== sid) return;
+  S.cur = first; if (first.seedId) S.used.add(first.seedId);
+  S.busy = false; renderRoom();
+}
+function kindTag(k) { return k === "followup" ? h("span", { class: "tag fu", text: "追問" }) : k === "new_topic" ? h("span", { class: "tag nt", text: "新主題" }) : h("span", { class: "tag nt", text: "開場" }); }
+function renderRoom() {
+  const p = S.persona, feed = $("#feed"); feed.textContent = "";
+  const qMsg = (num, q, tops) => h("div", { class: "msg s" }, h("div", { class: "meta" }, h("b", { text: p.name.split(" ")[0] + "　第 " + num + " 題" }), kindTag(q.kind), h("span", { class: "tag", text: q.topic }), q.clause ? h("span", { text: q.clause }) : null),
+    q.reaction ? h("div", { class: "react", text: q.reaction }) : null, h("p", { text: q.q }));
+  S.turns.forEach((t, i) => {
+    feed.append(qMsg(t.n, { q: t.q, topic: t.topic, clause: t.clause, kind: t.kind, reaction: t.prevReaction }));
+    feed.append(h("div", { class: "msg t" }, h("div", { class: "meta" }, h("b", { text: "您的回覆" })), h("p", { text: t.answer })));
+    if (t.und) feed.append(h("div", { class: "und" }, "學員理解：", h("b", { class: t.und === "懂了" ? "u1" : t.und === "半懂" ? "u2" : "u3", text: t.und })));
+  });
+  const answered = S.turns.length;
+  if (S.busy) {
+    feed.append(h("div", { class: "think" }, h("i"), h("i"), h("i"), h("span", { text: p.name.split(" ")[0] + (answered === 0 ? " 正在準備第一個問題…" : " 正在思考您的回答…") })));
+  } else if (answered >= 10) {
+    const last = S.turns[9];
+    feed.append(h("div", { class: "msg s" }, h("div", { class: "meta" }, h("b", { text: p.name.split(" ")[0] })), h("div", { class: "react", style: "border:0;padding:0", text: last.reaction || "" }), h("p", { text: "10 題結束了，謝謝老師。" })));
+    feed.append(h("div", { class: "endbox" }, h("b", { text: "10 題完成" }), h("span", { class: "hint", text: "按下按鈕後會彙整每題評分並產生整體評價與改善建議。" }), h("button", { class: "btn", type: "button", onclick: () => finish(false) }, "查看講師評價與回饋")));
+  } else {
+    feed.append(qMsg(answered + 1, S.cur));
+  }
+  const done = answered >= 10;
+  $("#compose").hidden = done;
+  $("#btnSend").disabled = S.busy; $("#ans").disabled = S.busy;
+  $("#btnEarly").hidden = !(answered >= 3 && !done);
+  $("#btnEarly").disabled = S.busy;
+  const prog = $("#prog"); prog.textContent = "";
+  for (let i = 0; i < 10; i++) prog.append(h("i", { class: i < answered ? "d" : i === answered ? "c" : "" }));
+  $("#plabel").textContent = done ? "已完成 10 / 10 題" : "第 " + (answered + 1) + " 題 / 共 10 題";
+  const tl = $("#topics"); tl.textContent = "";
+  const seen = S.turns.map(t => t.topic); if (!done && !S.busy) seen.push(S.cur.topic + "（進行中）");
+  seen.forEach(t => tl.append(h("li", { text: t })));
+  renderLeave();
+  const target = feed.lastElementChild; if (target) target.scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
+  if (!S.busy && !done) $("#ans").focus({ preventScroll: true });
+}
+let leaveAsk = false;
+function renderLeave() {
+  const b = $("#leaveBox"); b.textContent = "";
+  if (!leaveAsk) b.append(h("button", { class: "btn quiet", type: "button", style: "width:100%", onclick: () => { leaveAsk = true; renderLeave(); } }, "重新選擇學員"));
+  else b.append(h("div", { class: "panel" }, h("span", { style: "font-size:.9rem", text: "本次問答紀錄將會清除，確定離開？" }), h("div", { class: "row", style: "justify-content:flex-start" },
+    h("button", { class: "btn", type: "button", onclick: () => { leaveAsk = false; sid++; S.busy = false; show("screenPick"); } }, "確定離開"),
+    h("button", { class: "btn quiet", type: "button", onclick: () => { leaveAsk = false; renderLeave(); } }, "取消"))));
+}
+
+/* ===== 評估：AI 與離線 ===== */
+function parseJSON(t) {
+  if (!t) return null; const a = t.indexOf("{"), b = t.lastIndexOf("}"); if (a < 0 || b <= a) return null;
+  try { return JSON.parse(t.slice(a, b + 1)); } catch (e) { return null; }
+}
+function normEv(j, seed) {
+  const sc = j.scores || {};
+  const pts = asArr(j.model_points, 5);
+  return {
+    verdict: ["adequate", "partial", "inadequate"].includes(j.verdict) ? j.verdict : "partial",
+    scores: { accuracy: clamp5(sc.accuracy), completeness: clamp5(sc.completeness), clarity: clamp5(sc.clarity), level_fit: clamp5(sc.level_fit), depth: clamp5(sc.depth) },
+    strengths: asArr(j.strengths, 3), gaps: asArr(j.gaps, 4), errors: asArr(j.errors, 3),
+    points: pts.length ? pts : (seed ? seed.ref : [])
+  };
+}
+function buildTurnPrompt(turn) {
+  const p = S.persona, n = turn.n, last = n >= 10;
+  const prev = S.turns.slice(0, -1).map(t => `第${t.n}題｜${t.kind === "followup" ? "追問" : "新主題"}｜${t.topic}\n學員問：${t.q}\n講師答：${clip(t.answer, 500)}\n評估：${t.ev.verdict}`).join("\n\n") || "（無）";
+  let trailing = 0; for (let i = S.turns.length - 1; i >= 0 && S.turns[i].kind === "followup"; i--) trailing++;
+  const seed = findSeed(turn.seedId);
+  const remain = p.seeds.filter(s => !S.used.has(s.id)).map(s => `- ${s.id}｜${s.topic}｜${s.clause}`).join("\n") || "（題庫已用完，可自行延伸）";
+  const nextRule = last ? "這是第 10 題，不需要提出下一題，JSON 不要包含 next 欄位。" : `接著請決定下一題：
+- 若講師回答合理（verdict 為 adequate 且沒有事實錯誤），next.mode 用 "new_topic"：從「尚未涵蓋的題庫主題」挑一個最適合目前對話脈絡的，改寫成你的口吻提問；也可以自行提出同樣屬於 42001 範圍的新主題（seed_id 填 null）。
+- 若回答不完整、含錯誤、過於籠統或你角色自然會想深究，next.mode 用 "followup"，針對講師回答中的具體用詞或遺漏追問；目前已連續追問 ${trailing} 次，同一主題最多連續追問 2 次，達到上限就必須 new_topic。
+- 問題只問一件事，120 字以內，使用你的角色口吻。${p.id === "expert" ? "高階學員可延伸到 27001、27701、23894、42005、42006、EU AI Act 或金融、醫療等產業 domain。" : p.id === "mid" ? "中階學員可用 27001 與 ISO 9001 實務做類比。" : "初階學員的問題要口語，不使用未解釋的縮寫。"}
+尚未涵蓋的題庫主題：
+${remain}`;
+  return `你正在扮演 ISO/IEC 42001:2023 培訓課程的虛擬學員「${p.name}」，同時要以公正的教學評審角度評估講師的回答。
+【角色設定】${p.persona}
+【說話風格】${p.voice}
+【程度適配準則】${FIT_HINT[p.id]}
+【演練設定】講師選定的主章節是「${S.chapter.label}」，情境產業是「${S.ind.name}」（常見 AI 應用：${S.ind.eg}）。後續問題請盡量維持在該產業情境，並優先涵蓋所選章節；章節主要內容問夠了再延伸到相關條款。
+
+${FACTS}
+
+【先前對話】
+${prev}
+
+【這一題】第 ${n} 題（共 10 題）｜主題：${turn.topic}｜相關條款：${turn.clause}
+學員提問：${turn.q}
+講師回答：${turn.answer}
+${seed ? "本題的參考重點（僅供評分，不要照念）：\n- " + seed.ref.join("\n- ") : "本題為追問或自訂題，請依 42001 條文自行判斷參考重點。"}
+
+【任務】
+1. 評估講師回答。評分 1 到 5 的整數：accuracy 正確性、completeness 完整性、clarity 清晰度、level_fit 對「${p.name}」這種程度是否適配、depth 深度與實例延伸。要嚴格但公平，正確性優先；若有與標準不符的陳述，放進 errors 並說明正確內容。
+2. 以學員身分寫 reaction：1 到 2 句，反映你聽完後的真實感受，可自然帶出下一個疑問，但不要透露分數或評分。
+3. understanding 填 "懂了"、"半懂" 或 "還是困惑"。
+${nextRule}
+
+只輸出一個 JSON 物件，不要 Markdown、不要前後說明，格式：
+{"verdict":"adequate|partial|inadequate","scores":{"accuracy":1,"completeness":1,"clarity":1,"level_fit":1,"depth":1},"strengths":["最多2點，講師做得好的地方"],"gaps":["最多3點，缺漏或可加強之處"],"errors":["事實錯誤與正確說法，沒有就空陣列"],"model_points":["最多4點，這題理想回答的重點"],"reaction":"","understanding":"懂了|半懂|還是困惑"${last ? "" : `,"next":{"mode":"followup|new_topic","topic":"主題簡稱","clause":"相關條款","question":"","seed_id":"題庫id或null"}`}}`;
+}
+async function aiTurn(sample, turn) {
+  const out = await sample(buildTurnPrompt(turn), { cache: false, modelTier: "default" });
+  const j = parseJSON(out && out.text);
+  if (!j || !j.scores) throw { code: "bad_json" };
+  const seed = findSeed(turn.seedId);
+  const res = { ev: normEv(j, seed), reaction: String(j.reaction || "").trim(), und: ["懂了", "半懂", "還是困惑"].includes(j.understanding) ? j.understanding : null, next: null };
+  if (turn.n < 10 && j.next && String(j.next.question || "").trim()) {
+    const sid = j.next.seed_id && S.persona.seeds.some(s => s.id === j.next.seed_id) && !S.used.has(j.next.seed_id) ? j.next.seed_id : null;
+    res.next = { q: String(j.next.question).trim(), topic: String(j.next.topic || "延伸提問").slice(0, 30), clause: String(j.next.clause || "").slice(0, 40), kind: j.next.mode === "followup" ? "followup" : "new_topic", seedId: sid };
+  }
+  return res;
+}
+function localTurn(turn) {
+  const seed = findSeed(turn.seedId); const txt = turn.answer.toLowerCase(); const hit = [], miss = [];
+  (seed ? seed.kw : []).forEach(k => { const alts = k.split("|"); (alts.some(a => txt.includes(a.toLowerCase())) ? hit : miss).push(alts[0]); });
+  const cov = seed && seed.kw.length ? hit.length / seed.kw.length : 0.5, len = turn.answer.trim().length;
+  const verdict = cov >= 0.6 ? "adequate" : cov >= 0.3 ? "partial" : "inadequate";
+  const ev = {
+    verdict,
+    scores: { accuracy: clamp5(1 + cov * 4), completeness: clamp5(1 + cov * 4 - (len < 60 ? 1 : 0)), clarity: len < 40 ? 2 : len < 120 ? 3 : 4, level_fit: 3, depth: clamp5((len > 300 ? 4 : len > 150 ? 3 : 2) + (cov > 0.7 ? 1 : 0) - (cov < 0.3 ? 1 : 0)) },
+    strengths: hit.length ? ["回答提到了：" + hit.slice(0, 4).join("、")] : [],
+    gaps: miss.length ? ["未提到的關鍵概念：" + miss.slice(0, 4).join("、")] : [],
+    errors: [], points: seed ? seed.ref : [], note: "離線關鍵字比對，僅供參考"
+  };
+  const r = S.persona.react[verdict];
+  const left = S.persona.seeds.filter(s => !S.used.has(s.id));
+  const next = left.find(s => S.chapter.re.test(s.clause)) || left[0];
+  return { ev, reaction: pick(r), und: verdict === "adequate" ? "懂了" : verdict === "partial" ? "半懂" : "還是困惑",
+    next: next ? { q: next.q.replace(/^/, S.turns.length === 1 ? "（在" + S.ind.name + "的情境下）" : ""), topic: next.topic, clause: next.clause, kind: "new_topic", seedId: next.id } : null };
+}
+async function submitAnswer() {
+  if (S.busy || S.turns.length >= 10) return;
+  const text = $("#ans").value.trim();
+  if (text.length < 8) { $("#err").textContent = "回覆太短，請至少寫一句完整的說明。"; return; }
+  $("#err").textContent = "";
+  const c = S.cur;
+  const turn = { n: S.turns.length + 1, q: c.q, topic: c.topic, clause: c.clause, kind: c.kind, seedId: c.seedId, prevReaction: c.reaction || "", answer: text };
+  S.turns.push(turn); S.busy = true; $("#ans").value = ""; $("#cnt").textContent = "0 字　Ctrl／⌘ + Enter 送出"; renderRoom();
+  let res = null, sample = null;
+  try { sample = await getSample(); } catch (e) { sample = null; }
+  if (sample) {
+    try { turn.ev = { verdict: "partial" }; res = await aiTurn(sample, turn); turn.evMode = "ai"; }
+    catch (e) { res = null; turn.aiError = (e && e.code) || "error"; }
+  }
+  if (!res) { res = localTurn(turn); turn.evMode = "local"; }
+  turn.ev = res.ev; turn.reaction = res.reaction; turn.und = res.und;
+  if (turn.n < 10) {
+    let nx = res.next;
+    if (!nx) { const alt = localTurn({ ...turn, answer: turn.answer }).next; nx = alt || { q: "老師，我們可以換一個面向嗎？想請您談談 AIMS 導入後最常見的失敗原因。", topic: "導入常見失敗原因", clause: "整體", kind: "new_topic", seedId: null }; }
+    if (nx.seedId) S.used.add(nx.seedId);
+    S.cur = { ...nx, reaction: res.reaction };
+  }
+  S.busy = false;
+  renderRoom();
+}
+
+/* ===== 畫面三：評價 ===== */
+const gradeOf = s => s >= 85 ? "表現優秀" : s >= 70 ? "表現良好" : s >= 55 ? "尚可，需加強" : "需要明顯改善";
+function calc() {
+  const ts = S.turns, avg = {};
+  DIMS.forEach(d => { avg[d.k] = ts.reduce((a, t) => a + t.ev.scores[d.k], 0) / ts.length; });
+  const total = Math.round(DIMS.reduce((a, d) => a + avg[d.k] * d.w, 0) / 5 * 100);
+  const counts = { adequate: 0, partial: 0, inadequate: 0 }; ts.forEach(t => counts[t.ev.verdict]++);
+  return { avg, total, counts, errs: ts.reduce((a, t) => a + t.ev.errors.length, 0), local: ts.filter(t => t.evMode === "local").length };
+}
+const ADVICE = {
+  accuracy: { title: "提高條款與概念的正確性", why: "數題回答與標準內容有出入，或缺少條款依據。", action: "備課時逐題對照 42001 條文與 Annex A，回答時先說出條款編號（如 6.1.4、A.7）；沒有把握的細節，說「我確認後在課後補充」。" },
+  completeness: { title: "補齊每題的關鍵要點", why: "回答常只涵蓋題目的一部分。", action: "用固定骨架回答：定義、為什麼需要、怎麼做、稽核看什麼證據，最後用一句話收尾確認學員是否理解。" },
+  clarity: { title: "讓回答更有結構、更好懂", why: "部分回答偏短或段落不清。", action: "先講結論，再用 2 至 3 個重點展開，每個重點配一個例子。" },
+  level_fit: { title: "依學員程度調整用語與深度", why: "回答的用語或深度與學員程度有落差。", action: "對初階學員先用比喻再給術語；對中階學員用 27001 實務類比；對高階學員直接談邊界條件與跨標準關係。" },
+  depth: { title: "增加實例、證據與跨標準連結", why: "回答偏原則層級，缺少可操作的案例。", action: "每個重點準備一個產業案例與一項稽核證據；高階學員題目要主動連結 27001、27701、23894 與 AI Act。" }
+};
+function localSummary(r) {
+  const sorted = DIMS.slice().sort((a, b) => r.avg[a.k] - r.avg[b.k]);
+  const low = sorted.slice(0, 2), high = sorted[sorted.length - 1];
+  return {
+    comment: `本次與「${S.persona.name}」的 10 題問答，綜合表現為 ${r.total} 分（${gradeOf(r.total)}）。${r.counts.adequate} 題回答被學員視為充分，${r.counts.partial} 題部分充分，${r.counts.inadequate} 題不足。最強的面向是「${high.label}」，最需要加強的是「${low.map(d => d.label).join("」與「")}」。${r.errs ? `共有 ${r.errs} 處陳述可能與標準不符，建議逐題檢視。` : ""}`,
+    highlights: DIMS.filter(d => r.avg[d.k] >= 3.5).slice(0, 3).map(d => `${d.label}表現穩定（平均 ${r.avg[d.k].toFixed(1)} / 5）：${d.desc}。`),
+    improvements: low.map(d => ADVICE[d.k]),
+    practice: ["每題回答後主動反問學員「這樣說清楚嗎？」，再決定要不要補充。", "把常被追問的主題整理成一頁速查表，放進課前備課包。"],
+    study: S.turns.filter(t => t.ev.verdict !== "adequate").map(t => t.topic + "（" + t.clause + "）").slice(0, 4)
+  };
+}
+function buildFinalPrompt(r) {
+  const tx = S.turns.map(t => `第${t.n}題｜${t.kind === "followup" ? "追問" : "新主題"}｜${t.topic}｜${t.clause}\n問：${t.q}\n答：${clip(t.answer, 450)}\n判定：${t.ev.verdict}；分數 ${DIMS.map(d => d.label + t.ev.scores[d.k]).join(" ")}\n缺漏：${t.ev.gaps.join("；") || "無"}\n錯誤：${t.ev.errors.join("；") || "無"}`).join("\n\n");
+  return `你是資深的 ISO/IEC 42001 講師教練，剛看完一位講師與虛擬學員「${S.persona.name}」（${S.persona.level}，${S.persona.title}）的 ${S.turns.length} 題問答演練。請依逐題評估資料，給出整體評價與改善回饋，語氣專業、具體、有建設性，使用繁體中文。
+程度適配準則：${FIT_HINT[S.persona.id]}
+各面向平均（滿分5）：${DIMS.map(d => d.label + " " + r.avg[d.k].toFixed(1)).join("；")}；綜合 ${r.total} 分。
+
+${tx}
+
+請引用具體題號與內容，不要空泛。只輸出一個 JSON 物件，不要 Markdown：
+{"comment":"整體評語，150 至 250 字，先肯定再指出主要落差","highlights":["3點具體做得好的地方，附題號"],"improvements":[{"title":"改善主題","why":"依據哪幾題觀察到什麼問題","action":"下次可以具體怎麼做"}],"practice":["2至3個下次練習或教學時可立即採用的技巧"],"study":["2至4個建議補強的條款、附錄或相關標準，附一句為什麼"]}
+improvements 提供 3 至 4 項，依影響大小排序。`;
+}
+async function finish(early) {
+  if (S.turns.length < 3) return;
+  S.finished = true; const el = $("#screenReport"); el.textContent = ""; el.append(h("div", { class: "loading", text: "正在彙整 " + S.turns.length + " 題的評分並撰寫整體評價…" })); show("screenReport");
+  const r = calc(); let sum = null, aiSum = false;
+  const sample = await getSample().catch(() => null);
+  if (sample) {
+    try {
+      const out = await sample(buildFinalPrompt(r), { cache: false, modelTier: "default" }); const j = parseJSON(out && out.text);
+      if (j && j.comment) {
+        sum = { comment: String(j.comment), highlights: asArr(j.highlights, 4), improvements: (Array.isArray(j.improvements) ? j.improvements : []).slice(0, 4).map(x => ({ title: String(x.title || ""), why: String(x.why || ""), action: String(x.action || "") })).filter(x => x.title),
+          practice: asArr(j.practice, 4), study: asArr(j.study, 5) };
+        aiSum = true; if (!sum.improvements.length) sum.improvements = localSummary(r).improvements;
+      }
+    } catch (e) { sum = null; }
+  }
+  if (!sum) sum = localSummary(r);
+  S.report = { r, sum, aiSum, early };
+  renderReport();
+}
+function mdReport() {
+  const { r, sum } = S.report, p = S.persona, L = [];
+  L.push(`# ISO 42001 講師教學演練評價`, ``, `- 學員：${p.name}（${p.level}，${p.title}）`, `- 章節：${S.chapter.label}`, `- 情境產業：${S.ind.name}`, `- 日期：${new Date().toLocaleDateString("zh-TW")}`, `- 題數：${S.turns.length}`, `- 綜合分數：${r.total} / 100（${gradeOf(r.total)}）`, ``, `## 整體評語`, sum.comment, ``, `## 各面向（滿分 5）`);
+  DIMS.forEach(d => L.push(`- ${d.label}：${r.avg[d.k].toFixed(1)}（${d.desc}）`));
+  L.push(``, `## 做得好的地方`); sum.highlights.forEach(x => L.push(`- ${x}`));
+  L.push(``, `## 改善建議`); sum.improvements.forEach((x, i) => L.push(`${i + 1}. **${x.title}**`, `   - 觀察：${x.why}`, `   - 做法：${x.action}`));
+  if (sum.practice.length) { L.push(``, `## 下次可立即採用的技巧`); sum.practice.forEach(x => L.push(`- ${x}`)); }
+  if (sum.study.length) { L.push(``, `## 建議補強`); sum.study.forEach(x => L.push(`- ${x}`)); }
+  L.push(``, `## 逐題檢視`);
+  S.turns.forEach(t => { L.push(``, `### 第 ${t.n} 題｜${t.topic}（${t.kind === "followup" ? "追問" : "新主題"}）`, `學員提問：${t.q}`, ``, `您的回覆：${t.answer}`, ``, `判定：${{ adequate: "充分", partial: "部分充分", inadequate: "不足" }[t.ev.verdict]}`);
+    if (t.ev.strengths.length) L.push(`- 優點：${t.ev.strengths.join("；")}`); if (t.ev.gaps.length) L.push(`- 待補強：${t.ev.gaps.join("；")}`); if (t.ev.errors.length) L.push(`- 事實疑義：${t.ev.errors.join("；")}`); if (t.ev.points.length) L.push(`- 參考重點：${t.ev.points.join("；")}`); });
+  return L.join("\n");
+}
+function renderReport() {
+  const { r, sum, aiSum, early } = S.report, p = S.persona, el = $("#screenReport"); el.textContent = "";
+  const C = 2 * Math.PI * 62, off = C * (1 - r.total / 100);
+  const ring = h("div", { class: "ring" }); ring.innerHTML = `<svg viewBox="0 0 150 150" aria-hidden="true"><circle class="tr" cx="75" cy="75" r="62" fill="none" stroke-width="12"/><circle class="fg" cx="75" cy="75" r="62" fill="none" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}"/></svg>`;
+  ring.append(h("div", { class: "num" }, h("span", { text: String(r.total) }), h("small", { text: "/ 100" })));
+  const status = h("span", { class: "hint", text: (aiSum ? "整體評語由 AI 教練依逐題紀錄撰寫。" : "整體評語為離線範本產生。") + (r.local ? ` 有 ${r.local} 題為離線關鍵字評分，僅供參考。` : "") + (early ? " 本次提前結束。" : "") });
+  const dims = h("div", { class: "card" }, h("h3", { text: "五個面向" }), DIMS.map(d => h("div", { class: "dim", title: d.desc }, h("span", { text: d.label }), h("div", { class: "bar" }, h("i", { style: `width:${(r.avg[d.k] / 5 * 100).toFixed(0)}%` })), h("b", { text: r.avg[d.k].toFixed(1) }))), h("p", { class: "hint", text: "平均分數，滿分 5。程度適配以學員為準：" + FIT_HINT[p.id] }));
+  const hl = h("div", { class: "card" }, h("h3", { text: "做得好的地方" }), sum.highlights.length ? h("ul", null, sum.highlights.map(x => h("li", { text: x }))) : h("p", { class: "hint", text: "本次沒有明顯突出的面向，從下方的改善項目開始。" }),
+    h("h3", { text: "判定分布", style: "margin-top:6px" }), h("p", { text: `充分 ${r.counts.adequate} 題　部分充分 ${r.counts.partial} 題　不足 ${r.counts.inadequate} 題` }));
+  const imps = h("div", { class: "card" }, h("h3", { text: "改善建議" }), sum.improvements.map((x, i) => h("div", { class: "imp" }, h("b", { text: (i + 1) + ". " + x.title }), h("span", { text: x.why }), h("em", { text: "做法：" + x.action }))));
+  const extra = h("div", { class: "card" }, h("h3", { text: "下次可以直接用" }), h("ul", null, sum.practice.map(x => h("li", { text: x }))),
+    sum.study.length ? [h("h3", { text: "建議補強", style: "margin-top:6px" }), h("ul", null, sum.study.map(x => h("li", { text: x })))] : null);
+  const qs = h("div", { class: "qlist" }, S.turns.map(t => {
+    const avg = (DIMS.reduce((a, d) => a + t.ev.scores[d.k], 0) / DIMS.length).toFixed(1);
+    return h("details", { class: "q" }, h("summary", null, h("span", { class: "qn", text: "第 " + t.n + " 題" }), h("span", { text: t.topic }), kindTag(t.kind), h("span", { class: "vd " + t.ev.verdict, text: { adequate: "充分", partial: "部分充分", inadequate: "不足" }[t.ev.verdict] }), h("span", { class: "hint", text: "平均 " + avg + (t.evMode === "local" ? "（離線）" : "") })),
+      h("div", { class: "qbody" },
+        h("div", null, h("h4", { text: "學員提問" }), h("p", { text: t.q })), h("div", null, h("h4", { text: "您的回覆" }), h("p", { text: t.answer })),
+        t.ev.strengths.length ? h("div", null, h("h4", { text: "做得好" }), h("ul", null, t.ev.strengths.map(x => h("li", { text: x })))) : null,
+        t.ev.gaps.length ? h("div", null, h("h4", { text: "待補強" }), h("ul", null, t.ev.gaps.map(x => h("li", { text: x })))) : null,
+        t.ev.errors.length ? h("div", { class: "bad" }, h("h4", { text: "事實疑義" }), h("ul", null, t.ev.errors.map(x => h("li", { text: x })))) : null,
+        t.ev.points.length ? h("div", null, h("h4", { text: "理想回答的重點" }), h("ul", null, t.ev.points.map(x => h("li", { text: x })))) : null,
+        h("p", { class: "hint", text: DIMS.map(d => d.label + " " + t.ev.scores[d.k]).join("　") })));
+  }));
+  const msg = h("span", { class: "hint", id: "repMsg", role: "status" });
+  const acts = h("div", { class: "acts" },
+    h("button", { class: "btn", type: "button", onclick: () => openChapter(p.id) }, "再練習一次（" + p.name.split(" ")[0] + "，重選章節）"),
+    h("button", { class: "btn ghost", type: "button", onclick: () => { show("screenPick"); } }, "換一位學員"),
+    h("button", { class: "btn ghost", type: "button", onclick: async () => { try { await navigator.clipboard.writeText(mdReport()); msg.textContent = "已複製報告文字。"; } catch (e) { msg.textContent = "無法複製，請改用下載。"; } } }, "複製報告"),
+    dl ? h("button", { class: "btn ghost", type: "button", onclick: async () => { try { const d = new Date(), ds = d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0"); await dl.save({ filename: `ISO42001_trainer_feedback_${p.id}_${ds}.md`, data: mdReport() }); msg.textContent = "已儲存。"; } catch (e) { msg.textContent = e && e.code === "declined" ? "已取消儲存。" : "無法下載，請改用複製。"; } } }, "下載報告（.md）") : null, msg);
+  el.append(h("div", { class: "rep" },
+    h("div", { class: "hero" }, ring, h("div", null, h("h2", { text: "講師評價：" + gradeOf(r.total) }), h("p", { class: "sub", text: "學員 " + p.name + "（" + p.level + "）｜" + S.chapter.label + "｜" + S.ind.name + "｜" + S.turns.length + " 題" }), h("p", { text: sum.comment }), status)),
+    h("div", { class: "cols" }, dims, hl), imps, extra,
+    h("h2", { text: "逐題檢視", style: "font-size:1.2rem" }), qs, acts));
+  window.scrollTo(0, 0);
+}
+
+/* ===== 事件 ===== */
+$("#btnSend").addEventListener("click", submitAnswer);
+$("#btnEarly").addEventListener("click", () => finish(true));
+$("#ans").addEventListener("input", e => { $("#cnt").textContent = e.target.value.length + " 字　Ctrl／⌘ + Enter 送出"; });
+$("#ans").addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key === "Enter") { e.preventDefault(); submitAnswer(); } });
+renderPick(); initCaps();
+<\/script>
+
+<style>
+.pfoot{max-width:1120px;margin:32px auto 48px;padding:0 20px}
+.pfoot .box{border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:20px}
+.pfoot h2{font-size:1.15rem;margin-bottom:6px}
+.pfoot p.s{color:var(--muted);font-size:.9rem;margin-bottom:12px}
+.pfoot textarea{width:100%;min-height:260px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:12px;font-size:.88rem;line-height:1.65;resize:vertical}
+.pfoot .row{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+</style>
+<footer class="pfoot"><div class="box">
+<h2>自己建立專屬的模擬教室</h2>
+<p class="s">我們提供的題目有限。建議將下方提示詞貼到任一 AI 對話工具（如 Claude），即可自行建立模擬教室，隨時換章節、換產業重複練習。AI 的回答僅供練習參考，仍須回到 42001 標準原文確認。</p>
+<textarea id="promptBox" readonly>你是「ISO/IEC 42001 學員模擬室」的角色扮演教練，協助我練習擔任 42001 培訓講師。
+
+【設定】
+1. 先問我三件事（一次問完）：想練習的章節或附錄 B 控制措施、希望你扮演的學員程度（初階／中階／高階）、學員所屬產業。
+2. 依我的選擇扮演該學員。初階學員：只有基本概念，常問「為什麼」；中階學員：有 27001 經驗，常把 27001 的說法套到 42001；高階學員：實務經驗豐富，會追問證據與稽核判斷。
+
+【流程】
+1. 你以學員身份，一次只問一題，共 10 題。題目需貼近該產業的真實情境，並涵蓋：條文要求、與 27001 的差異、附錄 B 的實施指引、以及「什麼樣的實務證據對應此條文或控制措施」。
+2. 我回答後，你先以學員口吻簡短回應（例如：聽懂了／還是有疑問），並在括號標註「學員理解程度」（完全理解／部分理解／仍有疑惑）。若我說錯或不夠精準，請學員禮貌追問，而不是直接糾正。
+3. 10 題結束後，輸出評價報告：
+   - 總分（滿分 100）與等級；
+   - 五個面向各自的分數：條文正確性、與 27001 差異說明、實務證據對應、表達清晰度、互動與應變；
+   - 逐題檢視：我的回答、做得好的地方、待補強處、事實疑義（若有）、理想回答重點；
+   - 三點具體改善建議與下一輪練習建議。
+
+【規則】
+- 只依 ISO/IEC 42001 條文與附錄 A／B 的內容出題與評分；不確定的地方請明說「需對照標準原文確認」，不要編造條文編號或內容。
+- 不要替我回答，不要提前透露答案。
+- 此練習僅供自我準備，不計入任何正式考核成績。
+
+現在請開始：先問我那三件事。</textarea>
+<div class="row"><button class="btn" type="button" id="copyPrompt">複製提示詞</button><span class="hint" id="copyMsg" role="status"></span></div>
+</div></footer>
+<script>
+document.getElementById("copyPrompt").addEventListener("click",async function(){var t=document.getElementById("promptBox"),m=document.getElementById("copyMsg");try{await navigator.clipboard.writeText(t.value);m.textContent="已複製。"}catch(e){t.select();try{document.execCommand("copy");m.textContent="已複製。"}catch(e2){m.textContent="請手動選取複製。"}}});
+<\/script>
+</body>
+</html>
+</script>
+<script>var APPB=[{"h": "A.2 AI 相關政策", "items": [{"id": "A.2.2", "t": "AI 政策", "qs": [["低", "A.2.2 要求組織針對什麼建立並文件化政策？", "針對 AI 系統的開發或使用，建立並文件化 AI 政策。", "經核准的 AI 政策文件、版本紀錄。"], ["低", "制定 AI 政策時，應參考哪些輸入？", "業務策略、組織價值與文化、風險環境與風險胃納、法規與契約要求、對利害關係人的影響。", "政策制定會議紀錄、輸入資料清單。"], ["中", "AI 政策中的「偏離與例外處理」應如何設計？", "定義哪些情形可偏離、由誰核准、期限與補償措施，並留存紀錄與定期回顧。", "例外申請單、核准紀錄、例外清單的審查紀錄。"], ["中", "A.2.2 的 AI 政策與主條文 5.2 的要求如何對應？", "5.2 要求政策符合組織目的、提供設定 AI 目標的框架、承諾滿足要求與持續改善；A.2.2 則落實為針對 AI 活動的具體政策內容。", "政策條文與 5.2、A.2.2 的對照表。"], ["高", "公司只有一份通用資安政策，其中僅一句提到 AI。稽核員應如何判斷是否符合 A.2.2？", "檢視是否有針對 AI 的指導原則、例外處理，並反映 AI 風險與利害關係人影響。僅一句話通常不足，依風險與範圍開立觀察或不符合。", "資安政策原文、AI 政策缺口分析、訪談管理階層。"], ["高", "AI 政策已核准，但訪談時多數員工不知道其存在，該如何判斷？", "政策須被溝通且可取得。缺乏傳達證據可能構成不符合；應檢視公告管道、訓練與簽到紀錄，並跨單位抽樣訪談。", "公告紀錄、訓練簽到、跨單位訪談紀錄。"]]}, {"id": "A.2.3", "t": "與其他組織政策的一致性", "qs": [["低", "為什麼 AI 政策需要檢視與其他政策的一致性？", "AI 會牽涉資安、隱私、品質、人資、採購等政策，需避免互相衝突或遺漏。", "政策清單與對照表。"], ["低", "哪些既有政策常與 AI 相關？", "資訊安全、隱私與個資、資料治理、品質、採購與供應商管理、人力資源與倫理守則。", "政策地圖、各政策中與 AI 相關的條款。"], ["中", "如何找出「受 AI 影響」的既有政策？", "盤點 AI 系統、資料、用途與角色，逐一比對各政策的適用範圍與要求，記錄需修訂處與負責人。", "影響分析表、修訂計畫。"], ["中", "兩份政策對同一事項規定不同（如資料保存期限），該如何處理？", "釐清法規與適用順位，由政策擁有者協調修訂並公告，必要時明定例外。", "衝突登記與解決紀錄、修訂版本。"], ["高", "稽核發現 AI 政策要求資料去識別化，但隱私政策未提及，應如何判斷？", "檢查組織是否有一致性檢視機制並已識別差異。若從未檢視，屬 A.2.3 缺口；若已識別並在修訂中，可視進度判斷。", "政策對照表、審查紀錄、隱私政策版本。"], ["高", "組織新導入生成式 AI，但各政策皆未更新，如何查證？", "看是否有觸發條件（新技術、新用途）啟動政策檢視，是否更新員工規範與採購條款，並抽查變更紀錄。", "變更管理紀錄、政策修訂歷程、員工使用規範。"]]}, {"id": "A.2.4", "t": "AI 政策的審查", "qs": [["低", "AI 政策應在什麼時候審查？", "依規劃的期間定期審查，並在重大變更時另行審查。", "審查時程表、審查紀錄。"], ["低", "審查 AI 政策的目的是什麼？", "確保政策持續適合、充分且有效。", "審查結果與決議事項。"], ["中", "哪些事件可觸發額外審查？", "新法規、策略調整、重大 AI 事件、新技術或新用途、稽核與衝擊評鑑的發現。", "觸發事件登記、臨時審查紀錄。"], ["中", "審查時宜輸入哪些資訊？", "績效與目標達成情形、事件與申訴、稽核與管理審查結果、法規與利害關係人期望的變化。", "審查簡報、管理審查輸入資料。"], ["高", "政策兩年未審查，但並無重大變更，一定不符合嗎？", "取決於組織自訂的審查週期與理由。若自訂每年審查卻未執行，即有缺口；若週期合理且風險低，仍需證明政策持續適合。", "審查週期規定、上次審查紀錄。"], ["高", "審查紀錄只寫「維持原樣」，稽核員如何判斷審查有效性？", "檢視是否有輸入資料與討論依據、是否評估目標與事件資料。僅簽名而無依據，難以證明審查有效。", "審查會議紀錄、輸入資料、決議追蹤。"]]}]}, {"h": "A.3 內部組織", "items": [{"id": "A.3.2", "t": "AI 角色與責任", "qs": [["低", "哪些主題宜有明確指定的 AI 責任？", "AIMS 維持、風險管理、衝擊評鑑、資安與隱私、人類監督、供應商關係、資料品質管理等。", "角色職責表。"], ["低", "為什麼要把責任落到具名的角色？", "避免責任落空，確保決策、核准與事件處理有人負責。", "任命書、組織圖。"], ["中", "AI 系統擁有者與資料擁有者的責任如何區分？", "系統擁有者負責整體運作與風險；資料擁有者負責資料品質、授權與處置。兩者需協作並文件化。", "RACI 矩陣、系統與資料擁有者清單。"], ["中", "人類監督角色需要具備哪些條件？", "有足夠能力、權限、時間與資訊，能理解並在必要時干預系統輸出，並接受訓練。", "職責說明、授權與訓練紀錄。"], ["高", "組織把所有 AI 責任交給資安經理一人，稽核員如何判斷？", "檢視其能力與資源是否足夠，以及資料、法務、業務等跨部門責任是否被指派。單點集中可能是風險，需看實際運作。", "責任矩陣、對相關人員的訪談。"], ["高", "AI 系統外包開發，雙方責任劃分不清，如何查證？", "看合約與責任矩陣是否定義開發、部署、監控與事件責任，並與 A.10.2 銜接，訪談雙方窗口。", "合約責任條款、責任矩陣、雙方訪談。"]]}, {"id": "A.3.3", "t": "通報疑慮", "qs": [["低", "通報疑慮機制的目的為何？", "讓員工或外部人員對 AI 系統相關的疑慮，能被受理與處理。", "通報程序文件。"], ["低", "通報機制宜具備哪些特性？", "可保密或匿名、不被報復、有專人受理、及時回覆、可向管理階層報告。", "程序、管道公告。"], ["中", "疑慮如何與事件處理連動？", "分類為事件、風險或抱怨，派案、調查、結案，並回饋到風險與衝擊評鑑。", "案件登記、結案報告。"], ["中", "如何確保員工知道並信任此機制？", "入職與年度訓練、公告、公布統計與改善行動、管理階層表態。", "訓練紀錄、公告、統計報表。"], ["高", "通報管道存在，但一年來沒有任何案件，如何判斷其有效性？", "不能只看案件數，應以訪談或問卷了解員工的認知、使用障礙與信任度。", "認知調查、員工訪談。"], ["高", "有通報者反映主管冷處理其疑慮，稽核員如何處理？", "檢視防報復措施與調查流程，查案件處理時效與獨立性，必要時開立不符合並要求矯正。", "案件紀錄、調查報告、防報復規定。"]]}]}, {"h": "A.4 AI 系統的資源", "items": [{"id": "A.4.2", "t": "資源文件化", "qs": [["低", "A.4.2 要求文件化哪幾類資源？", "資料、工具、系統與運算、人力資源四類。", "各類資源清冊。"], ["低", "資源應依什麼來辨識？", "依 AI 系統生命週期各階段與相關 AI 活動所需來辨識。", "各階段資源對照表。"], ["中", "資源文件如何與風險評鑑連結？", "資源的限制與相依（如單一供應商、關鍵人員）是風險來源，評鑑時應引用。", "風險登錄冊、資源相依分析。"], ["中", "資源清冊多久更新一次？", "依規劃的週期更新，並在新增系統或供應商等重大變更時更新。", "更新紀錄、版本歷程。"], ["高", "清冊只列硬體與軟體授權，稽核員如何判斷？", "不完整：缺資料與人力資源，需補足並說明相依關係。", "清冊、缺口分析。"], ["高", "運算由雲端供應商提供，清冊應如何記錄？", "仍需記錄所依賴的服務、位置、責任與替代方案，並與供應商管理連結。", "服務清單、雲端合約、替代方案文件。"]]}, {"id": "A.4.3", "t": "資料資源", "qs": [["低", "資料資源文件的基本資訊有哪些？", "資料來源、更新日期、類別、取得與選擇程序、標註方式、使用目的、品質、保存與處置、已知偏見。", "資料資產清冊。"], ["低", "資料依用途常分哪些類別？", "訓練、驗證、測試與運作（正式使用）資料。", "資料集目錄。"], ["中", "為什麼要記錄資料的更新日期？", "用來判斷時效與重新訓練的需求，並追溯變更與模型版本的對應。", "資料版本與更新紀錄。"], ["中", "已知的偏見問題應如何記錄？", "描述偏見來源、受影響族群、緩解措施與殘餘風險。", "偏見評估報告。"], ["高", "模型使用網路公開資料，來源欄位只寫「網路」，如何判斷？", "不足：需能追溯具體來源、授權條件與蒐集方式，並與 A.7.3、A.7.5 連結。", "來源清單、授權文件。"], ["高", "同一資料集被多個系統使用，如何避免文件遺漏？", "以資料集為單位建立目錄並標示使用的系統，資料變更時通知各系統擁有者。", "資料與系統對照表、變更通知紀錄。"]]}, {"id": "A.4.4", "t": "工具資源", "qs": [["低", "工具資源包含哪些種類？", "演算法與模型類型、機器學習方法與最佳化、資料處理、建模與評估、開發與部署工具。", "工具清單。"], ["低", "為什麼要記錄開源或第三方工具？", "便於追蹤授權、漏洞、更新與供應商風險。", "元件清冊（如 SBOM）。"], ["中", "工具版本如何管理？", "記錄版本與來源並經核准，變更納入變更管理並評估對模型的影響。", "版本紀錄、變更單。"], ["中", "工具選擇準則可以包含哪些？", "適用性、安全性、授權、可解釋性、維護與支援。", "選型評估表。"], ["高", "團隊自行安裝未經核准的建模套件，稽核員怎麼看？", "檢視核准流程與例外控管。未列管工具可能引入風險，屬控制缺口。", "核准流程、軟體清單與實機比對。"], ["高", "模型依賴即將停止維護的開源函式庫，風險應如何處理？", "納入風險評鑑，規劃替代或維護方案，並記錄決策與期限。", "風險紀錄、處理計畫。"]]}, {"id": "A.4.5", "t": "系統與運算資源", "qs": [["低", "系統與運算資源要記錄哪些面向？", "運算、儲存、網路、部署位置、效能與擴充性。", "基礎架構文件。"], ["低", "為什麼要記錄部署位置？", "影響法規（如資料跨境）、延遲、資安與供應商責任。", "部署架構圖。"], ["中", "環境影響如何納入資源考量？", "評估能耗與碳足跡，依組織政策與目標納入決策。", "能耗報告、相關目標。"], ["中", "資源需求如何影響系統設計？", "預估容量與擴充需求，避免效能不足而影響可靠性與安全。", "容量規劃文件。"], ["高", "訓練在雲端、推論在地端，文件僅描述地端，稽核員怎麼辦？", "不完整：需涵蓋訓練與推論環境、資料流與責任。", "資料流圖、雲端服務清單。"], ["高", "運算資源中斷導致服務降級，如何查證組織的準備度？", "檢視容量與備援規劃、演練與事件處理紀錄。", "備援計畫、演練紀錄、事件報告。"]]}, {"id": "A.4.6", "t": "人力資源", "qs": [["低", "哪些角色常需要 AI 相關能力？", "資料科學家、AI 研究人員、人類監督角色、安全／資安／隱私等可信賴領域專家、領域專家。", "能力矩陣。"], ["低", "如何證明人員具備能力？", "學歷經歷、訓練、評估與實作紀錄。", "訓練與資格紀錄。"], ["中", "能力矩陣如何使用？", "比對角色需求與現況，找出缺口並規劃訓練或招募。", "缺口分析、訓練計畫。"], ["中", "人類監督者需要哪些能力？", "理解系統限制、判讀輸出、知道何時介入，並具備相應權限。", "角色說明、演練紀錄。"], ["高", "關鍵模型只有一位工程師熟悉，風險為何，如何處理？", "單點依賴，需知識傳承、備援人員與文件化。", "交接計畫、風險登錄。"], ["高", "稽核員發現相關人員的 AI 訓練證明已過期，如何判斷？", "檢視能力要求是否有效期與更新機制；過期卻仍執行相關任務，屬缺口。", "訓練有效期紀錄、任務指派紀錄。"]]}]}, {"h": "A.5 AI 系統衝擊評鑑", "items": [{"id": "A.5.2", "t": "衝擊評鑑流程", "qs": [["低", "A.5.2 要求組織建立什麼？", "建立、實施並文件化 AI 系統衝擊評鑑的流程，評估對個人、群體與社會的潛在後果。", "衝擊評鑑程序書。"], ["低", "衝擊評鑑流程中常見要素有哪些？", "觸發時機、評鑑範圍、參與角色、方法與準則、結果處理與審查。", "程序書與範本表單。"], ["中", "哪些情況應觸發（重新）評鑑？", "新系統上線、用途或範圍變更、模型重大更新、事件發生、法規變動。", "觸發條件清單、評鑑重啟紀錄。"], ["中", "衝擊評鑑與 6.1.4 的關係為何？", "6.1.4 是主條文的規劃要求；A.5.2 是落實的控制措施，兩者須一致。", "程序書與 6.1.4 的對照。"], ["高", "組織宣稱只做內部使用的 AI，因此不做衝擊評鑑，稽核員如何看？", "內部使用仍可能影響員工、客戶或決策對象。需看是否有文件化的判斷依據；沒有依據即缺口。", "免評鑑判斷紀錄、系統用途清單。"], ["高", "評鑑流程存在，但近一年新系統都沒有評鑑紀錄，如何處理？", "查觸發機制是否落實，抽樣新系統，缺紀錄則開立不符合並檢視變更管理。", "新系統清單與評鑑紀錄比對。"]]}, {"id": "A.5.3", "t": "衝擊評鑑文件化", "qs": [["低", "A.5.3 要求保留什麼？", "保留 AI 系統衝擊評鑑的結果，並依規定的期限保存。", "衝擊評鑑報告、保存規定。"], ["低", "評鑑報告通常包含哪些內容？", "系統描述、使用情境、利害關係人、潛在影響、嚴重度與可能性、緩解措施。", "報告範本。"], ["中", "保存期限如何決定？", "依法規、契約、組織政策與系統生命週期決定，並要有明確依據。", "保存期限規定。"], ["中", "評鑑結果如何影響風險處理？", "影響風險評鑑與處理，輸入至控制措施選擇與 SoA。", "結果與風險處理計畫的連結。"], ["高", "報告只有結論「無重大影響」，沒有方法與依據，稽核員如何判斷？", "無法證明評鑑有效，應要求補充方法、輸入與推論過程。", "報告內容、評鑑工作底稿。"], ["高", "系統已更新但報告仍是兩年前版本，如何判斷？", "檢視變更是否觸發重評鑑，沒有則為缺口。", "變更紀錄、報告版本。"]]}, {"id": "A.5.4", "t": "對個人或群體的衝擊", "qs": [["低", "A.5.4 要求評估哪類對象？", "評估 AI 系統對個人或群體的影響，如公平性、隱私、安全與可及性。", "影響評估報告。"], ["低", "哪些群體可能特別需要關注？", "弱勢或受保護群體、兒童、身心障礙者、少數族群。", "受影響群體清單。"], ["中", "如何評估公平性風險？", "分析資料與結果的偏差，依群體比較指標，並設定可接受的差距。", "偏差測試報告。"], ["中", "如何納入受影響者的意見？", "透過訪談、問卷或代表參與，並記錄如何採納。", "諮詢紀錄。"], ["高", "招募篩選的 AI 對某族群通過率明顯較低，如何處理？", "視為重大影響：需分析原因，調整資料或模型，加入人工覆核並追蹤改善。", "差異分析、改善計畫、覆核紀錄。"], ["高", "評鑑僅由開發團隊自評，稽核員如何看？", "缺乏獨立或多元觀點，需補充法務、使用者代表等參與。", "參與者名單、審查紀錄。"]]}, {"id": "A.5.5", "t": "對社會的衝擊", "qs": [["低", "A.5.5 關注的是哪個層面的影響？", "對社會的影響，如環境、經濟、文化、民主與公共安全。", "社會衝擊評估。"], ["低", "社會衝擊常見例子有哪些？", "假訊息擴散、就業衝擊、能耗與碳排、公共服務可近性。", "風險情境清單。"], ["中", "如何在系統規模不同時調整評鑑深度？", "依規模、使用範圍與影響程度採取分級做法。", "分級準則。"], ["中", "環境影響如何量測？", "能耗、碳足跡、硬體生命週期等指標與趨勢。", "能耗數據、碳排報告。"], ["高", "生成式 AI 可能被用於大量製造假訊息，組織如何展現已評估？", "需有濫用情境分析、防護（內容過濾、使用條款）、監控與回報機制。", "濫用情境分析、過濾規則、使用條款。"], ["高", "組織稱社會影響與其無關，如何查證？", "要求提供判斷依據並對照系統實際用途與規模。", "系統用途與規模資料。"]]}]}, {"h": "A.6 AI 系統生命週期", "items": [{"id": "A.6.1.2", "t": "負責任開發的目標", "qs": [["低", "A.6.1.2 要求組織辨識並文件化什麼？", "負責任開發 AI 系統的目標，並將其整合到生命週期。", "開發目標文件。"], ["低", "負責任開發目標的例子？", "公平、可解釋、安全、隱私、穩健、可追溯。", "目標清單。"], ["中", "目標如何轉成可驗證的準則？", "定義指標與門檻，納入需求與測試。", "需求規格、測試準則。"], ["中", "目標與 AI 政策（A.2.2）如何連結？", "政策提供原則，目標將其具體化並影響各階段決策。", "政策與目標對照。"], ["高", "開發團隊說有「責任 AI 原則」但從未用在審查，稽核員怎麼辦？", "只有宣示不足，需證明在設計審查、測試與放行門檻中落實。", "設計審查紀錄、放行準則。"], ["高", "目標彼此衝突（如準確度與可解釋性）時如何處理？", "需有取捨機制與決策紀錄，並考量風險與利害關係人。", "決策紀錄、取捨分析。"]]}, {"id": "A.6.1.3", "t": "負責任設計與開發流程", "qs": [["低", "A.6.1.3 要求建立什麼？", "負責任設計與開發 AI 系統的流程。", "開發流程文件。"], ["低", "流程應涵蓋哪些階段？", "需求、設計、開發、驗證與確認、部署、運作與退役。", "生命週期圖。"], ["中", "流程如何整合風險與衝擊評鑑？", "在關鍵里程碑要求評鑑更新，並設放行門檻。", "里程碑檢查表。"], ["中", "如何管控第三方元件與預訓練模型？", "評估來源、授權、風險，並納入驗證與監控。", "元件評估紀錄。"], ["高", "團隊以敏捷快速迭代，沒有正式設計文件，是否不符合？", "形式不限，但需證明流程要求被落實並留下證據，如迭代紀錄與審查。", "迭代審查紀錄、需求追蹤。"], ["高", "流程未涵蓋模型再訓練，稽核員如何判斷？", "再訓練是變更，需納入驗證、核准與記錄，缺漏即缺口。", "再訓練申請與驗證紀錄。"]]}, {"id": "A.6.2.2", "t": "需求與規格", "qs": [["低", "A.6.2.2 要求規範什麼？", "AI 系統的需求與規格，包含功能與非功能面。", "需求規格書。"], ["低", "AI 特有的需求有哪些？", "資料需求、效能指標、可解釋性、公平性、人類監督與穩健性。", "需求清單。"], ["中", "需求如何追溯到測試？", "建立追溯矩陣，每項需求對應驗證項目。", "追溯矩陣。"], ["中", "需求如何納入利害關係人的期望？", "透過訪談與需求會議，並與 4.2 連結。", "需求來源紀錄。"], ["高", "規格只描述準確率，沒有公平與安全，如何判斷？", "不完整，需對照目標與風險補足。", "缺口分析、風險對照。"], ["高", "需求變更頻繁卻無版本管理，稽核員怎麼做？", "檢視變更管理與影響評估，缺失屬缺口。", "變更紀錄。"]]}, {"id": "A.6.2.3", "t": "設計與開發文件", "qs": [["低", "A.6.2.3 要求文件化什麼？", "AI 系統設計與開發的決策與內容。", "設計文件。"], ["低", "常見的設計文件包含？", "架構、模型選擇、特徵、訓練方法、參數與限制。", "設計文件範本。"], ["中", "為什麼要記錄模型選擇理由？", "便於審查、重現、稽核與後續改善。", "模型選擇紀錄。"], ["中", "文件版本如何管理？", "與程式、資料與模型版本對應。", "版本管理工具紀錄。"], ["高", "訓練環境無法重現，稽核員如何看？", "缺少可追溯性，風險高，需補足環境與參數記錄。", "環境設定檔、重現測試。"], ["高", "關鍵設計決策只在口頭討論，沒有紀錄，如何判斷？", "要求補留書面證據，缺乏則為缺口。", "會議紀錄、決策單。"]]}, {"id": "A.6.2.4", "t": "驗證與確認", "qs": [["低", "驗證與確認的差異？", "驗證確認是否按規格建造；確認驗證是否符合預期使用。", "測試計畫與報告。"], ["低", "常見的測試類型？", "效能、穩健性、公平性、安全與使用者驗收測試。", "測試報告。"], ["中", "測試資料如何避免與訓練資料重疊？", "資料切分與隔離管控，並記錄。", "資料切分記錄。"], ["中", "放行準則如何設定？", "依目標與風險設門檻，未達標不得上線。", "放行檢查單。"], ["高", "測試通過率 95%，但失敗集中在特定群體，如何處理？", "需分群分析，評估公平性並決定是否放行或補強。", "分群測試報告。"], ["高", "上線後環境與測試條件差異大，稽核員如何看？", "需展示測試涵蓋實際情境，或補強運作中的監控。", "情境對照、監控方案。"]]}, {"id": "A.6.2.5", "t": "部署", "qs": [["低", "A.6.2.5 要求組織什麼？", "制定部署計畫，並確認部署前滿足要求。", "部署計畫。"], ["低", "部署前應確認哪些項目？", "驗證結果、風險處理、人員培訓、回復計畫與通知。", "部署檢查單。"], ["中", "部署核准由誰決定？", "依角色與權限，由指定的核准者決定。", "核准紀錄。"], ["中", "為什麼要有回復（rollback）計畫？", "降低部署失敗或異常時的影響。", "回復程序、演練紀錄。"], ["高", "系統緊急上線略過審查，如何處理？", "需有緊急變更程序，事後補審並留存紀錄。", "緊急變更紀錄。"], ["高", "分階段部署（灰度）的證據如何呈現？", "展示範圍、監控指標、擴大條件與決策。", "灰度計畫與監控資料。"]]}, {"id": "A.6.2.6", "t": "運作與監控", "qs": [["低", "A.6.2.6 要求哪些持續活動？", "監控、維護、支援與必要的改善。", "監控計畫。"], ["低", "常見監控指標？", "準確度、漂移、延遲、錯誤、投訴與使用情形。", "監控儀表板。"], ["中", "如何偵測模型漂移？", "比較資料分佈與效能趨勢，設閾值與警示。", "漂移報告、警示紀錄。"], ["中", "監控異常如何處理？", "事件程序：分級、調查、矯正與回報。", "事件單。"], ["高", "無人負責看監控儀表板，如何判斷？", "需指派責任與回應時效，並檢視實際回應紀錄。", "責任指派、回應紀錄。"], ["高", "模型長期未更新而環境改變，風險如何評估？", "納入風險評鑑並決定重新訓練或退役。", "風險紀錄、評估報告。"]]}, {"id": "A.6.2.7", "t": "技術文件", "qs": [["低", "技術文件的用途？", "支援使用者、稽核與維護，說明系統運作與限制。", "技術文件。"], ["低", "常見內容？", "用途、架構、資料說明、效能、限制、使用說明。", "文件目錄。"], ["中", "對不同讀者如何分層？", "面向使用者、運維與稽核人員各準備適合版本。", "文件清單。"], ["中", "文件如何保持最新？", "與變更流程綁定，定期審查。", "更新紀錄。"], ["高", "文件揭露的限制與實際不符，如何處理？", "視為資訊不實，需更正並評估影響。", "差異分析、更正紀錄。"], ["高", "外部客戶要求的文件與內部不一致，如何判斷？", "需有發布審查，確保一致並控制敏感資訊。", "發布審查紀錄。"]]}, {"id": "A.6.2.8", "t": "事件記錄", "qs": [["低", "A.6.2.8 要求記錄什麼？", "AI 系統運作期間的事件日誌，至少涵蓋必要的生命週期階段。", "日誌設定與樣本。"], ["低", "日誌可用於？", "追溯、事件調查、稽核與改善。", "調查案例。"], ["中", "日誌保存與保護如何規範？", "依風險與法規決定保存期，並限制存取與防竄改。", "保存規定、存取權限。"], ["中", "日誌應避免記錄哪些資訊？", "不必要的個資與機密，需遮罩或最小化。", "遮罩規則。"], ["高", "日誌容量不足被覆寫，稽核員如何看？", "可能無法追溯，需檢討容量與備份。", "容量規劃、備份紀錄。"], ["高", "事件調查時缺少關鍵日誌，如何處理？", "視為缺口，需補強記錄範圍並評估已發生影響。", "調查報告、改善計畫。"]]}]}, {"h": "A.7 AI 系統的資料", "items": [{"id": "A.7.2", "t": "開發與改善用資料", "qs": [["低", "A.7.2 要求建立什麼？", "資料管理流程，說明 AI 系統開發與改善所用資料。", "資料管理程序。"], ["低", "資料管理流程常含哪些項目？", "隱私與安全、資料品質、來源、標註、保存與處置。", "程序與子規範。"], ["中", "資料管理與一般資料治理的關係？", "可整合於既有治理，但需涵蓋 AI 特有面向。", "治理框架對照。"], ["中", "資料用途變更時如何管控？", "需重新評估授權與風險並核准。", "用途變更單。"], ["高", "團隊臨時取用客戶資料做訓練，未走流程，如何處理？", "違反資料管理要求，需調查、停止並補程序。", "資料存取紀錄、事件單。"], ["高", "資料管理流程只涵蓋訓練資料，不含測試資料，如何判斷？", "範圍不完整，應涵蓋生命週期各類資料。", "程序範圍。"]]}, {"id": "A.7.3", "t": "資料取得", "qs": [["低", "A.7.3 要求組織決定並記錄什麼？", "資料的取得與選擇方式。", "資料取得紀錄。"], ["低", "資料可能的取得管道？", "自有、客戶提供、購買、公開、合成資料。", "來源清單。"], ["中", "取得第三方資料前應確認？", "授權、使用範圍、隱私與品質。", "合約、授權文件。"], ["中", "合成資料的風險？", "可能失真或放大偏見，需驗證代表性。", "驗證報告。"], ["高", "爬取網站資料用於訓練，稽核員應關注什麼？", "授權、服務條款與個資，需有法務評估。", "法務意見、爬取規則。"], ["高", "資料購自供應商但無來源說明，如何處理？", "要求補足來源證明，否則視為風險並限制使用。", "供應商文件、風險紀錄。"]]}, {"id": "A.7.4", "t": "資料品質", "qs": [["低", "A.7.4 要求什麼？", "定義並確保資料品質需求被滿足。", "資料品質規範。"], ["低", "資料品質的面向？", "準確、完整、一致、時效、代表性。", "品質指標。"], ["中", "如何衡量代表性？", "比較資料分佈與目標族群，找出缺口。", "分佈分析。"], ["中", "資料品質問題如何處理？", "清理、補充、排除並記錄原因。", "清理紀錄。"], ["高", "品質低於標準但已上線，稽核員怎麼辦？", "評估影響，決定回復或補強並更新風險。", "影響評估、決策紀錄。"], ["高", "標註人員缺乏一致標準，如何判斷？", "需標註指引、一致性檢查與訓練。", "標註指引、一致性報告。"]]}, {"id": "A.7.5", "t": "資料來源追溯", "qs": [["低", "資料溯源（provenance）是什麼？", "記錄資料來源與歷經的處理與轉換。", "溯源紀錄。"], ["低", "為什麼需要溯源？", "支援追溯、稽核、責任歸屬與問題調查。", "調查案例。"], ["中", "如何記錄轉換過程？", "工具記錄資料血緣與版本，包含轉換步驟。", "血緣圖。"], ["中", "溯源與版本管理的關係？", "每個資料集版本應可對應來源與處理。", "版本與溯源對照。"], ["高", "資料經多手傳遞，來源無法確認，如何處理？", "風險高，應限制用途或補足證明。", "來源驗證紀錄。"], ["高", "模型出問題需追溯訓練資料，但無紀錄，稽核員如何看？", "嚴重缺口，需補強溯源機制。", "改善計畫。"]]}, {"id": "A.7.6", "t": "資料準備", "qs": [["低", "A.7.6 要求規範什麼？", "資料準備的準則與方法，如清理、轉換、標註。", "資料準備規範。"], ["低", "資料準備常見步驟？", "清理、正規化、特徵工程、標註、切分。", "流程圖。"], ["中", "為什麼要記錄準備方法？", "確保可重現並可審查潛在偏見。", "方法紀錄。"], ["中", "特徵選擇與偏見的關係？", "敏感屬性或其代理變數可能造成歧視。", "特徵審查紀錄。"], ["高", "準備階段排除部分資料導致代表性下降，如何處理？", "需評估影響並記錄決策。", "排除準則與影響分析。"], ["高", "資料準備由外包完成，稽核員應確認什麼？", "合約責任、品質控管、保密與驗收。", "合約、驗收紀錄。"]]}]}, {"h": "A.8 AI 系統的資訊（對利害關係人）", "items": [{"id": "A.8.2", "t": "系統文件與使用者資訊", "qs": [["低", "A.8.2 要求提供什麼？", "為使用者提供使用 AI 系統所需的文件與資訊。", "使用手冊、說明頁。"], ["低", "資訊應包含？", "用途、限制、效能、風險與如何求助。", "使用說明。"], ["中", "如何確保使用者理解？", "清楚語言、提示與必要的訓練。", "使用者回饋。"], ["中", "更新時如何通知？", "變更通知機制與版本說明。", "通知紀錄。"], ["高", "系統有已知限制卻未告知使用者，如何處理？", "屬資訊不足，需補充並評估風險。", "限制揭露紀錄。"], ["高", "使用手冊過於技術，一般使用者看不懂，如何判斷？", "需依受眾調整，並驗證理解。", "使用者測試。"]]}, {"id": "A.8.3", "t": "外部報告", "qs": [["低", "A.8.3 要求建立什麼？", "讓利害關係人報告 AI 系統負面影響的管道。", "報告管道說明。"], ["低", "常見管道？", "客服、專用信箱、網頁表單。", "管道公告。"], ["中", "如何處理報告？", "受理、分類、調查、回覆並追蹤。", "案件紀錄。"], ["中", "回覆時效如何設定？", "依嚴重度設不同時效並監控達成。", "SLA 與統計。"], ["高", "外部報告進入一般客服而沒有升級，如何判斷？", "需有升級機制連到 AI 相關負責人。", "升級流程。"], ["高", "無人使用該管道，是否即為有效？", "需確認可見性與易用性，並檢視推廣。", "公告位置、測試。"]]}, {"id": "A.8.4", "t": "事件溝通", "qs": [["低", "A.8.4 要求組織決定並記錄什麼？", "向使用者與利害關係人溝通 AI 系統事件的計畫。", "事件溝通計畫。"], ["低", "溝通內容通常包含？", "事件說明、影響、已採取措施與後續。", "通知範本。"], ["中", "何時需通報主管機關？", "依法規與契約要求，由法務判定。", "法規對照。"], ["中", "如何演練溝通？", "桌面演練與角色模擬。", "演練紀錄。"], ["高", "發生事件但延遲通知客戶，稽核員如何看？", "對照契約與計畫，評估是否不符並要求改善。", "事件時間線、通知紀錄。"], ["高", "通知內容與調查結論不一致，如何處理？", "需有審核與更正機制。", "審核紀錄、更正通知。"]]}, {"id": "A.8.5", "t": "對利害關係人的資訊", "qs": [["低", "A.8.5 要求組織決定並記錄什麼？", "向利害關係人報告資訊的義務。", "義務清單。"], ["低", "義務來源有哪些？", "法規、契約、客戶要求與自我承諾。", "來源對照。"], ["中", "如何追蹤義務履行？", "建立登記與負責人，定期審查。", "履行追蹤表。"], ["中", "與 4.2 的關聯？", "4.2 識別利害關係人需求，A.8.5 落實為資訊義務。", "對照表。"], ["高", "新法規增加透明度義務但無更新，如何判斷？", "檢視法規監控與更新機制。", "法規更新紀錄。"], ["高", "對不同客戶承諾不同揭露內容，如何管控？", "需集中登記並控管一致性。", "承諾登記冊。"]]}]}, {"h": "A.9 AI 系統的使用", "items": [{"id": "A.9.2", "t": "負責任使用流程", "qs": [["低", "A.9.2 要求建立什麼？", "負責任使用 AI 系統的流程。", "使用管理程序。"], ["低", "流程通常涵蓋？", "核准使用、使用規範、監督與例外處理。", "使用規範。"], ["中", "員工使用外部生成式 AI 工具如何管控？", "核准清單、資料分類限制、教育訓練與監控。", "工具核准清單、規範。"], ["中", "如何確保使用者遵守？", "訓練、簽署與稽核。", "簽署與稽核紀錄。"], ["高", "員工把機密貼到外部聊天機器人，稽核員怎麼看？", "檢視規範與技術管控，並依事件程序處理。", "事件單、DLP 設定。"], ["高", "影子 AI（未經核准工具）如何發現？", "透過盤點、網路監控與問卷。", "盤點報告。"]]}, {"id": "A.9.3", "t": "負責任使用目標", "qs": [["低", "A.9.3 要求組織辨識什麼？", "引導負責任使用 AI 系統的目標。", "使用目標文件。"], ["低", "與 A.6.1.2 的差異？", "A.6.1.2 面向開發；A.9.3 面向使用。", "對照表。"], ["中", "目標如何落實於使用？", "轉為使用規範與監督指標。", "指標報表。"], ["中", "如何衡量達成？", "設定可量測指標並定期審查。", "審查紀錄。"], ["高", "目標只寫在政策但沒有指標，如何判斷？", "無法證明達成，需補指標。", "缺口分析。"], ["高", "不同部門使用目標不同，如何處理？", "需協調一致或明確差異並核准。", "協調紀錄。"]]}, {"id": "A.9.4", "t": "預期用途", "qs": [["低", "A.9.4 要求確保什麼？", "AI 系統依預期用途與說明使用。", "使用監控。"], ["低", "預期用途從哪裡定義？", "需求規格、文件與使用條款。", "用途聲明。"], ["中", "如何偵測超出預期的使用？", "監控使用模式與回饋，設警示。", "異常使用報表。"], ["中", "超出用途時如何處理？", "評估風險，限制或重新評鑑並更新文件。", "處置紀錄。"], ["高", "客戶將系統用於高風險情境，如何管控？", "契約限制、監控與必要時終止。", "契約條款、處置紀錄。"], ["高", "內部團隊延伸用途但未通知，如何判斷？", "應走變更與重新評鑑，否則缺口。", "變更紀錄。"]]}]}, {"h": "A.10 第三方與客戶關係", "items": [{"id": "A.10.2", "t": "責任分配", "qs": [["低", "A.10.2 要求確保什麼？", "生命週期中各方的責任被分配與劃分。", "責任矩陣。"], ["低", "涉及哪些各方？", "組織、供應商、客戶與其他第三方。", "關係圖。"], ["中", "責任如何文件化？", "合約、SLA 與責任矩陣。", "合約條款。"], ["中", "責任重疊或空白如何處理？", "識別並協商，更新文件。", "協商紀錄。"], ["高", "供應商模型出問題，雙方互推責任，如何避免？", "事前明確定義事件責任與溝通。", "合約、演練。"], ["高", "責任矩陣多年未更新，如何判斷？", "檢視變更觸發與審查。", "審查紀錄。"]]}, {"id": "A.10.3", "t": "供應商", "qs": [["低", "A.10.3 要求建立什麼？", "確保供應商服務符合組織負責任開發與使用方法的流程。", "供應商管理程序。"], ["低", "供應商評估項目？", "能力、風險、資安、隱私與合規。", "評估表。"], ["中", "如何持續監督？", "定期評估、報告與稽核。", "評估紀錄。"], ["中", "合約應包含哪些要求？", "透明度、資料處理、事件通報、稽核權。", "合約範本。"], ["高", "供應商拒絕提供模型資訊，如何處理？", "評估風險並決定限制使用、補償控制或替換。", "風險評估、決策。"], ["高", "使用開源模型，供應商評估如何做？", "評估授權、維護、社群與漏洞，並自行驗證。", "評估與驗證紀錄。"]]}, {"id": "A.10.4", "t": "客戶", "qs": [["低", "A.10.4 要求確保什麼？", "考量客戶期望與需求，使其被滿足。", "客戶要求清單。"], ["低", "客戶資訊來源？", "合約、需求訪談、問卷與回饋。", "客戶回饋紀錄。"], ["中", "如何向客戶說明限制？", "使用條款與文件，清楚揭露。", "條款與說明。"], ["中", "客戶回饋如何納入改善？", "匯整分析並回饋至開發。", "改善紀錄。"], ["高", "客戶要求超出系統能力，如何處理？", "需評估並誠實溝通，不過度承諾。", "溝通紀錄。"], ["高", "不同客戶期望衝突，如何管理？", "分級與優先順序，並文件化。", "決策紀錄。"]]}]}];
+var DIFF=[{"n": 1, "t": "範圍、用語與組織角色", "c": "條款 1、3；4.1", "qs": [["低", "42001 的適用對象與 27001 有何不同？", "27001 針對資訊安全管理；42001 針對提供或使用 AI 系統的組織，管理 AI 相關的風險與責任。", "AIMS 範圍文件。"], ["低", "42001 新增了哪些與 AI 有關的用語？", "如 AI 系統、AI 風險、AI 系統衝擊評鑑等，需與 27001 的資安用語區分。", "術語表、文件用語對照。"], ["低", "27001 的核心目標與 42001 的差異？", "27001 保護資訊的機密性、完整性、可用性；42001 另關注負責任的 AI，如公平、透明、安全與影響。", "政策與目標文件。"], ["低", "兩者採用的管理系統架構是否相似？", "都採高階結構（HLS），主條文編號與框架相近，故可整合。", "整合管理系統地圖。"], ["中", "4.1 在 42001 需額外考慮哪些外部與內部議題？", "AI 相關的法規、社會期待、技術趨勢、組織的 AI 策略與角色。", "議題清單（4.1 紀錄）。"], ["中", "42001 為何要求決定組織在 AI 的角色？", "角色（如提供者、開發者、使用者）影響適用的要求與責任（此點建議對照正式版確認）。", "角色判定紀錄。"], ["中", "AIMS 範圍與 ISMS 範圍重疊時如何處理？", "可整合但需確保 AI 系統與相關活動被涵蓋，並說明界線。", "範圍聲明、整合說明。"], ["高", "組織已有 27001 認證，主張 AI 全在 ISMS 範圍，稽核員如何看？", "需檢視是否涵蓋 AI 特有面向（衝擊、公平、生命週期），否則不足。", "ISMS 範圍文件與 AI 系統清單比對。"], ["高", "組織只使用外部 AI 服務，是否需要 AIMS？", "可能仍有使用者角色責任，需依範圍與角色判斷並說明理由。", "角色與範圍判定。"], ["高", "範圍排除某些 AI 系統，如何判斷合理性？", "需有明確依據且不影響要求的滿足，否則為缺口。", "排除理由紀錄、系統盤點。"]]}, {"n": 2, "t": "利害關係人", "c": "4.2", "qs": [["低", "4.2 要求組織決定什麼？", "相關利害關係人、其要求與需求，以及哪些會成為 AIMS 的要求。", "利害關係人登記。"], ["低", "42001 的利害關係人比 27001 多了哪些類型？", "如受 AI 影響的個人與社群、監管機關、AI 供應商與客戶、倫理團體。", "利害關係人清單。"], ["低", "利害關係人的要求來源？", "法規、契約、期望與自願承諾。", "要求登記冊。"], ["低", "4.2 的結果用於哪裡？", "用於範圍、風險與目標，也影響 A.8.5 等控制。", "連結文件。"], ["中", "如何識別受 AI 影響但不是客戶的群體？", "從系統用途與衝擊評鑑推導，如被決策對象。", "衝擊評鑑輸入。"], ["中", "利害關係人期望如何轉成要求？", "評估適用性，決定納入 AIMS 並記錄。", "決議紀錄。"], ["中", "多久更新一次？", "定期與重大變化時更新。", "更新紀錄。"], ["高", "清單只列客戶與主管機關，稽核員怎麼看？", "未涵蓋受影響群體與供應商，與衝擊評鑑不一致。", "衝擊評鑑與清單對照。"], ["高", "利害關係人要求互相衝突時如何處理？", "需有取捨與決策紀錄。", "決策紀錄。"], ["高", "新法規生效但清單未更新，如何判斷？", "檢視法規監控與觸發更新機制。", "法規追蹤紀錄。"]]}, {"n": 3, "t": "AI 政策", "c": "5.2", "qs": [["低", "42001 的政策與 27001 的資安政策有何差異？", "需另有 AI 政策，涵蓋 AI 目的、負責任原則與承諾。", "AI 政策文件。"], ["低", "5.2 要求政策包含哪些承諾？", "滿足適用要求、持續改善 AIMS，並提供設定目標的框架。", "政策條文。"], ["低", "政策必須讓誰取得？", "文件化、組織內溝通，並可供相關利害關係人取得。", "公告紀錄。"], ["低", "政策由誰制定與核准？", "由最高管理階層制定並核准。", "核准簽核。"], ["中", "AI 政策可否併入資安政策？", "可整合但要明確涵蓋 AI 特有內容。", "政策對照。"], ["中", "政策如何與 A.2.2 銜接？", "5.2 為管理系統層級，A.2.2 為控制措施層級的具體政策。", "對照表。"], ["中", "負責任 AI 原則如何體現於政策？", "明確列出原則並連結目標與控制。", "政策與目標對照。"], ["高", "政策內容空泛，只有口號，如何判斷？", "缺乏框架與承諾，需對照要求補足。", "缺口分析。"], ["高", "最高管理階層無法說明政策，稽核員如何看？", "檢視領導與承諾的證據，包含審查與參與。", "訪談、管理審查紀錄。"], ["高", "政策與實際作法衝突，如何處理？", "視為執行不一致，開立不符合並要求矯正。", "現場觀察與政策比對。"]]}, {"n": 4, "t": "AI 目標與附錄 C", "c": "6.2", "qs": [["低", "42001 的目標與 27001 有何差異？", "目標需與 AI 政策與負責任 AI 相關，可參考附錄 C 的目標範例。", "目標清單。"], ["低", "附錄 C 提供什麼？", "潛在的 AI 目標與風險來源參考。", "附錄 C 對照。"], ["低", "目標需具備哪些特性？", "可量測、與政策一致、被監控、被溝通並更新。", "目標管理表。"], ["低", "6.2 要求計畫目標如何達成？", "決定做什麼、資源、負責人、時程與評估方式。", "行動計畫。"], ["中", "如何選擇適用的 AI 目標？", "依風險與利害關係人期望並參考附錄 C。", "選擇紀錄。"], ["中", "目標如何量測公平性？", "設定指標與門檻，如群體差異。", "指標與測量報告。"], ["中", "目標未達成時如何處理？", "分析原因，調整計畫並報告管理階層。", "矯正紀錄。"], ["高", "目標只有「提升效率」，是否符合？", "需與 AI 政策及風險相關，並可量測。", "缺口分析。"], ["高", "附錄 C 的目標全數照抄，稽核員如何看？", "需證明與組織情境相關，並有依據。", "選擇依據。"], ["高", "目標與營運指標脫節，如何判斷？", "檢視是否被監控並用於決策。", "監控報表。"]]}, {"n": 5, "t": "AI 風險評鑑", "c": "6.1.2；8.2", "qs": [["低", "42001 風險評鑑與 27001 有何主要差異？", "除資安風險外，需涵蓋 AI 特有風險，如偏見、透明度與安全性。", "風險評鑑方法。"], ["低", "風險準則包含什麼？", "可接受性準則與評鑑準則，需一致且可重複。", "風險準則文件。"], ["低", "8.2 要求什麼？", "依規劃間隔與重大變更時執行風險評鑑並保留結果。", "評鑑紀錄。"], ["低", "附錄 C 在風險評鑑的角色？", "提供風險來源參考。", "附錄 C 對照。"], ["中", "如何辨識 AI 特有風險？", "依系統生命週期、資料與用途分析。", "風險登錄冊。"], ["中", "風險擁有者如何設定？", "各風險指派負責人並核准處理。", "風險擁有者清單。"], ["中", "風險結果如何與衝擊評鑑連結？", "衝擊評鑑結果輸入風險評鑑。", "對照表。"], ["高", "沿用 27001 風險方法，未增加 AI 風險，如何判斷？", "缺少 AI 特有面向，視為不足。", "方法比對。"], ["高", "風險評鑑一年僅做一次，但系統頻繁更新，如何看？", "需因重大變更而評鑑，檢視觸發機制。", "變更與評鑑時間比對。"], ["高", "風險可接受性準則不明，如何處理？", "無法一致判斷，需補準則。", "準則文件。"]]}, {"n": 6, "t": "風險處理、適用性聲明與控制來源", "c": "6.1.3；8.3", "qs": [["低", "42001 的控制措施來源是哪裡？", "附錄 A，並可參考附錄 B 的實施指引；27001 則為其附錄 A。", "控制措施清單。"], ["低", "適用性聲明（SoA）需包含什麼？", "必要控制、納入理由、是否實施，以及排除理由。", "SoA 文件。"], ["低", "風險處理計畫要求什麼？", "針對風險選擇處理選項、控制、負責人與時程，並由擁有者核准。", "處理計畫。"], ["低", "8.3 要求什麼？", "實施風險處理計畫並保留結果。", "執行紀錄。"], ["中", "必要控制如何決定？", "由風險處理選項推導，並與附錄 A 比對確認未遺漏。", "比對紀錄。"], ["中", "可否使用附錄 A 以外的控制？", "可，需說明依據並在 SoA 反映。", "自訂控制紀錄。"], ["中", "殘餘風險如何處理？", "由風險擁有者核准接受並記錄。", "殘餘風險核准。"], ["高", "SoA 排除多項控制只寫「不適用」，如何判斷？", "需有具體理由，並與範圍與風險一致。", "排除理由紀錄。"], ["高", "SoA 與實際實施不符，如何處理？", "視為不一致，需更正並檢視控制有效性。", "現場與 SoA 比對。"], ["高", "沿用 27001 SoA 直接擴充，稽核員如何看？", "需確認涵蓋 42001 附錄 A 全部並說明處理方式。", "SoA 對照。"]]}, {"n": 7, "t": "AI 系統衝擊評鑑", "c": "6.1.4；8.4", "qs": [["低", "衝擊評鑑是 27001 有的要求嗎？", "不是，這是 42001 特有的要求。", "衝擊評鑑程序。"], ["低", "6.1.4 要求評估什麼？", "AI 系統對個人、群體與社會的潛在後果。", "評鑑報告。"], ["低", "8.4 要求什麼？", "依規劃的間隔或重大變更時執行衝擊評鑑並保留結果。", "評鑑紀錄。"], ["低", "衝擊評鑑與風險評鑑的差異？", "風險評鑑著眼組織；衝擊評鑑著眼受影響的人與社會（此為重點，仍請對照原文）。", "兩者範本。"], ["中", "評鑑結果如何使用？", "輸入風險處理、設計與目標。", "結果追蹤。"], ["中", "誰應參與評鑑？", "開發、法務、使用者代表與領域專家。", "參與者名單。"], ["中", "與 A.5 控制措施的關係？", "6.1.4 與 8.4 為管理系統要求，A.5 為具體控制。", "對照表。"], ["高", "只做風險評鑑而無衝擊評鑑，如何判斷？", "缺少 42001 特有要求，開立不符合。", "文件檢查。"], ["高", "衝擊評鑑結論皆為低，無分析過程，如何看？", "缺乏方法與依據，無法證明有效。", "工作底稿。"], ["高", "系統升級未重評鑑，如何處理？", "違反變更觸發要求，需補評鑑。", "變更紀錄。"]]}, {"n": 8, "t": "運作規劃與生命週期", "c": "8.1–8.4；A.6", "qs": [["低", "8.1 要求建立什麼？", "規劃、實施並控制所需流程，以滿足要求。", "運作程序。"], ["低", "42001 的生命週期概念是什麼？", "涵蓋需求、設計、開發、驗證、部署、運作與退役。", "生命週期流程圖。"], ["低", "外包流程如何管理？", "需控制並確保符合要求。", "供應商管理紀錄。"], ["低", "變更如何管理？", "計畫變更需控制，非預期變更需評估影響。", "變更紀錄。"], ["中", "A.6 與 8.1 的關係？", "8.1 要求控制，A.6 提供生命週期控制措施。", "對照表。"], ["中", "如何把風險處理融入運作？", "將控制嵌入流程與檢查點。", "檢查點設計。"], ["中", "運作控制的證據通常有哪些？", "程序、紀錄、監控報告與審查。", "證據清單。"], ["高", "僅有開發流程而無運作監控，如何判斷？", "生命週期不完整，缺運作階段控制。", "流程檢查。"], ["高", "外包開發的模型無法取得測試紀錄，如何處理？", "需合約要求並自行驗證。", "合約與驗證。"], ["高", "緊急變更繞過審查，稽核員怎麼看？", "需有緊急程序與事後審查。", "緊急變更紀錄。"]]}, {"n": 9, "t": "資源、能力與認知", "c": "7.1–7.3", "qs": [["低", "7.1 要求提供什麼？", "建立、實施、維持與持續改善 AIMS 所需資源。", "資源計畫。"], ["低", "42001 對能力的特別要求？", "相關人員需具備 AI 相關的能力，如技術、倫理與法規。", "能力矩陣。"], ["低", "7.3 認知的對象？", "在組織控制下工作的人，需知政策、貢獻與不符合的後果。", "認知訓練紀錄。"], ["低", "能力證據包含哪些？", "學歷、訓練、經驗與評估。", "人事與訓練檔案。"], ["中", "如何決定所需能力？", "依角色與風險，並與 A.4.6 連結。", "能力需求表。"], ["中", "缺口如何處理？", "訓練、招募或外部支援，並評估有效性。", "行動紀錄。"], ["中", "認知如何查證？", "訪談、測驗與觀察。", "訪談紀錄。"], ["高", "AI 團隊都有證照但無倫理訓練，如何看？", "能力需涵蓋負責任 AI 與法規，不足則為缺口。", "訓練內容比對。"], ["高", "訓練只有簽到，無評估有效性，如何判斷？", "缺乏有效性證據。", "評估紀錄。"], ["高", "關鍵人員離職後無接手，如何處理？", "資源與能力風險，需有承接機制。", "交接紀錄。"]]}, {"n": 10, "t": "紀錄與文件化資訊", "c": "7.5；8.2–8.4 紀錄", "qs": [["低", "7.5 要求哪些文件化資訊？", "標準要求的與組織認為必要的文件化資訊。", "文件清單。"], ["低", "42001 特別需要保存的紀錄？", "風險評鑑、處理、衝擊評鑑結果等。", "紀錄清冊。"], ["低", "文件如何控制？", "可取得、適用、保護，並控制版本、保存與處置。", "文件管制程序。"], ["低", "與 27001 的相似處？", "文件化資訊框架相近，可整合。", "整合文件系統。"], ["中", "AI 系統技術文件與管理系統文件如何區分？", "前者屬系統層級，後者屬管理系統層級，兩者需連結。", "文件地圖。"], ["中", "保存期限如何決定？", "依法規、契約與系統生命週期。", "保存規定。"], ["中", "電子紀錄如何防竄改？", "存取控制、版本與日誌。", "系統設定。"], ["高", "紀錄存在但無法追溯到特定系統版本，如何看？", "可追溯性不足。", "版本對照。"], ["高", "過期的評鑑報告仍在使用，如何處理？", "文件管制缺口，需更新並清理。", "文件版本檢查。"], ["高", "外部供應商的紀錄由對方保管，如何確保可取得？", "需合約約定並驗證可取得性。", "合約與調閱測試。"]]}];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');}
+var BANK_CSS = ':root{--navy:#0b2a4a;--orange:#ff6a13;--teal:#2f6f8f;--ink:#26323b;--mute:#65737e;--line:#dbe3ea}'
+ + '*{box-sizing:border-box}body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:#f4f7fa;line-height:1.75;font-size:16px}'
+ + 'header{background:var(--navy);color:#fff;padding:28px 20px}header .w,main,.bar .w{max-width:900px;margin:auto}header h1{margin:0 0 6px;font-size:26px}header p{margin:0;opacity:.9;font-size:14px}'
+ + '.bar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:10px 16px;z-index:5}.bar .w{display:flex;flex-wrap:wrap;gap:8px;align-items:center}'
+ + '.bar a{color:var(--navy);text-decoration:none;font-size:13px;border:1px solid var(--line);border-radius:14px;padding:2px 10px;background:#fbfcfd}.bar a:hover{border-color:var(--orange)}'
+ + '.bar .sep{width:1px;height:20px;background:var(--line)}.bar .lb{font-size:13px;color:var(--mute)}'
+ + 'main{padding:16px}.draft{background:#fff6e8;border:1px solid #f0d3a6;border-radius:8px;padding:10px 14px;font-size:14px;margin-bottom:12px}'
+ + 'h2{color:var(--navy);margin:28px 0 8px;font-size:20px;border-bottom:2px solid var(--orange);padding-bottom:4px}'
+ + '.item{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}.tag{display:inline-block;background:var(--teal);color:#fff;border-radius:4px;padding:1px 10px;font-size:13px;margin-bottom:6px}'
+ + '.qa{padding:8px 0;border-top:1px dashed var(--line)}.q{margin:4px 0}.btn{background:var(--orange);color:#fff;border:0;border-radius:6px;padding:5px 14px;font-size:14px;cursor:pointer;font-family:inherit}'
+ + '.tb{background:#fff;color:var(--navy);border:1px solid var(--navy)}.tb.on{background:var(--navy);color:#fff}'
+ + '.lv{display:inline-block;border-radius:10px;padding:0 8px;font-size:12px;margin-right:6px;color:#fff;vertical-align:1px}.lv.L{background:#3a9a6a}.lv.M{background:#d49a1a}.lv.H{background:#c44a3a}'
+ + '.ans{display:none;background:#eef8f3;border:1px solid #bfe3d0;border-radius:8px;padding:10px 14px;margin-top:8px}.qa.open .ans{display:block}'
+ + '.ev{margin-top:8px;padding-top:8px;border-top:1px dashed #bfe3d0}.ev b{color:var(--teal)}'
+ + 'body.f-L .qa:not(.L),body.f-M .qa:not(.M),body.f-H .qa:not(.H){display:none}'
+ + '@media print{.bar{display:none}.ans{display:block}.btn{display:none}}';
+var TOGGLE = "this.parentNode.classList.toggle('open');this.textContent=this.parentNode.classList.contains('open')?'收起答案':'看答案'";
+var LVMAP = {'低':'L','中':'M','高':'H'};
+function qaBlock(n,q){
+  var k = LVMAP[q[0]];
+  return '<div class="qa ' + k + '"><p class="q"><span class="lv ' + k + '">' + q[0] + '</span><b>Q' + n + '</b>　' + esc(q[1]) + '</p><button class="btn" onclick="' + TOGGLE + '">看答案</button>'
+    + '<div class="ans">' + esc(q[2]) + '<div class="ev"><b>實務證據對應：</b>' + esc(q[3]) + '</div></div></div>';
+}
+function bankPage(title, sub, groups){
+  var nav = '', body = '', n = 0, gi = 0;
+  groups.forEach(function(g){
+    gi++;
+    nav += '<a href="#g' + gi + '">' + esc(g.h) + '</a>';
+    body += '<h2 id="g' + gi + '">' + esc(g.h) + '</h2>';
+    g.items.forEach(function(it){
+      body += '<div class="item"><span class="tag">' + esc(it.tag) + '</span>';
+      it.qs.forEach(function(q){ n++; body += qaBlock(n, q); });
+      body += '</div>';
+    });
+  });
+  var all = "document.querySelectorAll('.qa')";
+  var tools = '<button class="btn" onclick="' + all + '.forEach(function(e){e.classList.add(\'open\');e.querySelector(\'button\').textContent=\'收起答案\'})">全部展開</button>'
+    + '<button class="btn tb" onclick="' + all + '.forEach(function(e){e.classList.remove(\'open\');e.querySelector(\'button\').textContent=\'看答案\'})">全部收起</button>'
+    + '<span class="sep"></span><span class="lb">難度</span>';
+  [['','全部'],['L','低'],['M','中'],['H','高']].forEach(function(f){
+    tools += '<button class="btn tb" onclick="document.body.className=\'' + (f[0] ? 'f-' + f[0] : '') + '\'">' + f[1] + '</button>';
+  });
+  return '<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' + esc(title) + '</title><style>' + BANK_CSS + '</style></head><body>'
+    + '<header><div class="w"><h1>' + esc(title) + '</h1><p>' + esc(sub) + '　共 ' + n + ' 題</p></div></header>'
+    + '<div class="bar"><div class="w">' + tools + '<span class="sep"></span>' + nav + '</div></div>'
+    + '<main><div class="draft">草案：題目與答案依 ISO/IEC 42001 的條文與附錄 B 指引重點整理，正式發放前將由資深稽核員對照正式版審閱；請先自己作答，再按「看答案」對照。實務證據對應為建議的查證方向，實際考核以標準原文為準。</div>' + body + '</main></body></html>';
+}
+function openHtml(html){
+  var blob = new Blob([html], {type:'text/html;charset=utf-8'});
+  var w = window.open(URL.createObjectURL(blob), '_blank');
+  if(!w){ alert('瀏覽器擋住了新分頁，請允許此頁開啟彈出視窗後再試一次。'); }
+}
+function openBank(kind){
+  var html;
+  if(kind === 'appb'){
+    var groups = APPB.map(function(g){ return {h:g.h, items:g.items.map(function(it){ return {tag:it.id + '　' + it.t, qs:it.qs}; })}; });
+    html = bankPage('附錄 B 題庫', '42001 附錄 A 控制措施 × 附錄 B 指引重點（每項 6 題：低 2、中 2、高 2）', groups);
+  } else {
+    var items = DIFF.map(function(d){ return {tag:'差異 ' + d.n + '　' + d.t + '（' + d.c + '）', qs:d.qs}; });
+    html = bankPage('27001 與 42001 重點差異題庫', '主條文 10 大重點差異（每項 10 題：低 4、中 3、高 3）', [{h:'10 大重點差異', items:items}]);
+  }
+  openHtml(html);
+}
+function openSim(){ openHtml(document.getElementById('simsrc').textContent.split('<\\/script>').join('</scr'+'ipt>')); }
+</script>
+</body>
+</html>
